@@ -254354,3 +254354,673 @@
 1492478,77923,Marlon,Remo,Sao Paulo,Brasileirao,2026-11-26T23:00:00,visitante,D,True,45,0.0,0.0,0.0,0.0,0,0
 1492478,9962,Vitor Bueno,Remo,Sao Paulo,Brasileirao,2026-11-26T23:00:00,visitante,F,True,12,0.0,0.0,0.0,0.0,0,0
 1492478,10581,Yago Pikachu,Remo,Sao Paulo,Brasileirao,2026-11-26T23:00:00,visitante,D,True,78,0.0,1.0,0.0,0.0,0,0
+1603087,409612,Yaseen Al Zubaidi,Al Kholood,Al Khaleej Saihat,Pro League Arabia,2026-11-27T12:15:00,local,F,True,1,0.0,0.0,0.0,0.0,0,0
+1603087,442479,Sultan Al Shehri,Al Kholood,Al Khaleej Saihat,Pro League Arabia,2026-11-27T12:15:00,local,D,True,1,0.0,0.0,0.0,0.0,0,0
+1603087,44314,Abdulrahman Al Dosari,Al Kholood,Al Khaleej Saihat,Pro League Arabia,2026-11-27T12:15:00,local,M,True,13,0.0,0.0,0.0,0.0,0,0
+1603087,450674,Hamed Abdullah Yousef,Al Kholood,Al Khaleej Saihat,Pro League Arabia,2026-11-27T12:15:00,local,G,True,90,0.0,0.0,0.0,0.0,0,0
+1603087,44738,Ramzi Solan,Al Kholood,Al Khaleej Saihat,Pro League Arabia,2026-11-27T12:15:00,local,D,True,90,0.0,0.0,0.0,0.0,1,0
+1603087,163019,E. Utkus,Al Kholood,Al Khaleej Saihat,Pro League Arabia,2026-11-27T12:15:00,local,D,True,90,0.0,0.0,0.0,0.0,0,0
+1603087,633732,Mansour Camara,Al Kholood,Al Khaleej Saihat,Pro League Arabia,2026-11-27T12:15:00,local,D,True,90,0.0,0.0,0.0,0.0,0,0
+1603087,37925,S. Pinas,Al Kholood,Al Khaleej Saihat,Pro League Arabia,2026-11-27T12:15:00,local,D,True,90,0.0,0.0,0.0,0.0,0,0
+1603087,302051,S. Cissé,Al Kholood,Al Khaleej Saihat,Pro League Arabia,2026-11-27T12:15:00,local,M,True,90,0.0,0.0,0.0,3.0,0,0
+1603087,19475,J. Buckley,Al Kholood,Al Khaleej Saihat,Pro League Arabia,2026-11-27T12:15:00,local,M,True,90,0.0,0.0,0.0,1.0,0,0
+1603087,442470,Muhammad Sawan,Al Kholood,Al Khaleej Saihat,Pro League Arabia,2026-11-27T12:15:00,local,M,True,89,0.0,0.0,0.0,0.0,0,0
+1603087,183747,Iker Kortajarena,Al Kholood,Al Khaleej Saihat,Pro League Arabia,2026-11-27T12:15:00,local,M,True,90,0.0,1.0,0.0,2.0,1,0
+1603087,309364,Coba,Al Kholood,Al Khaleej Saihat,Pro League Arabia,2026-11-27T12:15:00,local,M,True,96,1.0,0.0,4.0,7.0,1,0
+1603087,127688,J. Domingues,Al Kholood,Al Khaleej Saihat,Pro League Arabia,2026-11-27T12:15:00,local,F,True,77,1.0,0.0,1.0,4.0,0,0
+1603087,310869,Nawaf Al Saadi,Al Khaleej Saihat,Al Kholood,Pro League Arabia,2026-11-27T12:15:00,visitante,F,True,45,0.0,0.0,0.0,0.0,0,0
+1603087,44014,Saeed Al Hamsal,Al Khaleej Saihat,Al Kholood,Pro League Arabia,2026-11-27T12:15:00,visitante,D,True,19,0.0,0.0,0.0,0.0,0,0
+1603087,440696,Thamer Al Khaibri,Al Khaleej Saihat,Al Kholood,Pro League Arabia,2026-11-27T12:15:00,visitante,F,True,8,0.0,0.0,0.0,1.0,0,0
+1603087,44599,Ahmad Asiri,Al Khaleej Saihat,Al Kholood,Pro League Arabia,2026-11-27T12:15:00,visitante,D,True,18,0.0,0.0,0.0,0.0,0,0
+1603087,41973,Miguel Crespo,Al Khaleej Saihat,Al Kholood,Pro League Arabia,2026-11-27T12:15:00,visitante,M,True,19,0.0,0.0,0.0,1.0,0,0
+1603087,55878,A. Moris,Al Khaleej Saihat,Al Kholood,Pro League Arabia,2026-11-27T12:15:00,visitante,G,True,90,0.0,0.0,0.0,0.0,1,0
+1603087,44485,Fawaz Al Saqour,Al Khaleej Saihat,Al Kholood,Pro League Arabia,2026-11-27T12:15:00,visitante,D,True,71,0.0,0.0,0.0,0.0,0,0
+1603087,3335,K. Kouyaté,Al Khaleej Saihat,Al Kholood,Pro League Arabia,2026-11-27T12:15:00,visitante,D,True,72,0.0,0.0,0.0,0.0,1,0
+1603087,2627,Mohammed Al Khabrani,Al Khaleej Saihat,Al Kholood,Pro League Arabia,2026-11-27T12:15:00,visitante,D,True,90,0.0,0.0,0.0,0.0,0,0
+1603087,21486,Pedro Rebocho,Al Khaleej Saihat,Al Kholood,Pro League Arabia,2026-11-27T12:15:00,visitante,D,True,90,0.0,0.0,0.0,0.0,0,0
+1603087,44495,Saleh  Al Amri,Al Khaleej Saihat,Al Kholood,Pro League Arabia,2026-11-27T12:15:00,visitante,M,True,45,0.0,0.0,0.0,0.0,0,0
+1603087,44724,Majed Kanabah,Al Khaleej Saihat,Al Kholood,Pro League Arabia,2026-11-27T12:15:00,visitante,M,True,71,0.0,0.0,0.0,0.0,1,0
+1603087,414,Omar Mascarell,Al Khaleej Saihat,Al Kholood,Pro League Arabia,2026-11-27T12:15:00,visitante,M,True,90,0.0,0.0,0.0,1.0,1,0
+1603087,21146,A. Fulgini,Al Khaleej Saihat,Al Kholood,Pro League Arabia,2026-11-27T12:15:00,visitante,M,True,82,0.0,0.0,0.0,2.0,0,0
+1603087,18881,J. King,Al Khaleej Saihat,Al Kholood,Pro League Arabia,2026-11-27T12:15:00,visitante,F,True,90,1.0,0.0,1.0,2.0,0,0
+1603087,30437,M. Barrow,Al Khaleej Saihat,Al Kholood,Pro League Arabia,2026-11-27T12:15:00,visitante,M,True,90,0.0,0.0,0.0,2.0,0,0
+1603088,44331,Yasir Al Shahrani,Al-Qadisiyah FC,Al-Fayha,Pro League Arabia,2026-11-27T14:20:00,local,D,True,45,0.0,0.0,1.0,1.0,0,0
+1603088,328403,Mohammed Al Qahtani,Al-Qadisiyah FC,Al-Fayha,Pro League Arabia,2026-11-27T14:20:00,local,F,True,17,0.0,0.0,0.0,0.0,0,0
+1603088,44374,Turki Al Ammar,Al-Qadisiyah FC,Al-Fayha,Pro League Arabia,2026-11-27T14:20:00,local,M,True,29,1.0,0.0,1.0,2.0,0,0
+1603088,2918,K. Casteels,Al-Qadisiyah FC,Al-Fayha,Pro League Arabia,2026-11-27T14:20:00,local,G,True,90,0.0,0.0,0.0,0.0,0,0
+1603088,304467,Jehad Abdullatif Ahm,Al-Qadisiyah FC,Al-Fayha,Pro League Arabia,2026-11-27T14:20:00,local,D,True,45,0.0,0.0,0.0,1.0,0,0
+1603088,735,Nacho,Al-Qadisiyah FC,Al-Fayha,Pro League Arabia,2026-11-27T14:20:00,local,D,True,90,0.0,0.0,0.0,0.0,0,0
+1603088,51449,G. Álvarez,Al-Qadisiyah FC,Al-Fayha,Pro League Arabia,2026-11-27T14:20:00,local,D,True,90,0.0,0.0,0.0,0.0,0,0
+1603088,403087,Mohammed Abu Al Shamat,Al-Qadisiyah FC,Al-Fayha,Pro League Arabia,2026-11-27T14:20:00,local,M,True,89,1.0,0.0,1.0,4.0,0,0
+1603088,306380,Musab Al Juwayr,Al-Qadisiyah FC,Al-Fayha,Pro League Arabia,2026-11-27T14:20:00,local,M,True,73,0.0,1.0,0.0,0.0,0,0
+1603088,19,J. Weigl,Al-Qadisiyah FC,Al-Fayha,Pro League Arabia,2026-11-27T14:20:00,local,M,True,90,0.0,0.0,0.0,0.0,0,0
+1603088,36902,T. Reijnders,Al-Qadisiyah FC,Al-Fayha,Pro League Arabia,2026-11-27T14:20:00,local,M,True,90,0.0,0.0,1.0,2.0,0,0
+1603088,371025,S. Suleiman,Al-Qadisiyah FC,Al-Fayha,Pro League Arabia,2026-11-27T14:20:00,local,M,True,61,0.0,0.0,0.0,0.0,0,0
+1603088,44322,Abdullah Al Salem,Al-Qadisiyah FC,Al-Fayha,Pro League Arabia,2026-11-27T14:20:00,local,F,True,61,0.0,0.0,0.0,1.0,0,0
+1603088,35532,J. Quiñones,Al-Qadisiyah FC,Al-Fayha,Pro League Arabia,2026-11-27T14:20:00,local,F,True,90,0.0,0.0,2.0,6.0,0,0
+1603088,636444,A. Al Siyahi,Al-Qadisiyah FC,Al-Fayha,Pro League Arabia,2026-11-27T14:20:00,local,M,True,1,0.0,0.0,0.0,0.0,0,0
+1603088,557381,M. Sangare,Al-Qadisiyah FC,Al-Fayha,Pro League Arabia,2026-11-27T14:20:00,local,F,True,29,0.0,0.0,0.0,0.0,0,0
+1603088,8714,F. Sakala,Al-Fayha,Al-Qadisiyah FC,Pro League Arabia,2026-11-27T14:20:00,visitante,F,True,90,0.0,0.0,2.0,6.0,0,0
+1603088,439769,Turki Al Jaadi,Al-Fayha,Al-Qadisiyah FC,Pro League Arabia,2026-11-27T14:20:00,visitante,D,True,15,0.0,0.0,0.0,0.0,0,0
+1603088,44652,Mukhir Al Rashidi,Al-Fayha,Al-Qadisiyah FC,Pro League Arabia,2026-11-27T14:20:00,visitante,D,True,17,0.0,0.0,0.0,0.0,0,0
+1603088,237103,Lázaro,Al-Fayha,Al-Qadisiyah FC,Pro League Arabia,2026-11-27T14:20:00,visitante,F,True,10,0.0,0.0,0.0,1.0,0,0
+1603088,47473,Jason,Al-Fayha,Al-Qadisiyah FC,Pro League Arabia,2026-11-27T14:20:00,visitante,F,True,90,0.0,0.0,0.0,0.0,0,0
+1603088,483647,Ali Al Hussain,Al-Fayha,Al-Qadisiyah FC,Pro League Arabia,2026-11-27T14:20:00,visitante,M,True,90,0.0,0.0,0.0,0.0,0,0
+1603088,10170,Hugo Moura,Al-Fayha,Al-Qadisiyah FC,Pro League Arabia,2026-11-27T14:20:00,visitante,M,True,90,0.0,0.0,0.0,0.0,0,0
+1603088,47343,Alfa Semedo,Al-Fayha,Al-Qadisiyah FC,Pro League Arabia,2026-11-27T14:20:00,visitante,M,True,90,0.0,0.0,1.0,1.0,0,0
+1603088,415164,Yago Santana,Al-Fayha,Al-Qadisiyah FC,Pro League Arabia,2026-11-27T14:20:00,visitante,M,True,80,0.0,0.0,1.0,3.0,0,0
+1603088,576305,R. Enad,Al-Fayha,Al-Qadisiyah FC,Pro League Arabia,2026-11-27T14:20:00,visitante,D,True,75,0.0,0.0,0.0,1.0,0,0
+1603088,30444,O. Colley,Al-Fayha,Al-Qadisiyah FC,Pro League Arabia,2026-11-27T14:20:00,visitante,D,True,90,0.0,0.0,0.0,0.0,0,0
+1603088,2630,Ziyad Al Sahafi,Al-Fayha,Al-Qadisiyah FC,Pro League Arabia,2026-11-27T14:20:00,visitante,D,True,90,0.0,0.0,0.0,0.0,1,0
+1603088,44361,Mohammed Al Baqawi,Al-Fayha,Al-Qadisiyah FC,Pro League Arabia,2026-11-27T14:20:00,visitante,D,True,73,0.0,0.0,0.0,0.0,0,0
+1603088,2968,O. Mosquera,Al-Fayha,Al-Qadisiyah FC,Pro League Arabia,2026-11-27T14:20:00,visitante,G,True,90,0.0,0.0,0.0,0.0,0,0
+1584475,48211,F. Aliti,Alanyaspor,Konyaspor,Super Lig Turquia,2026-11-27T17:00:00,local,D,True,90,0.0,0.0,0.0,1.0,0,0
+1584475,19042,F. Hadërgjonaj,Alanyaspor,Konyaspor,Super Lig Turquia,2026-11-27T17:00:00,local,D,True,90,0.0,0.0,0.0,2.0,1,0
+1584475,43084,I. Hagi,Alanyaspor,Konyaspor,Super Lig Turquia,2026-11-27T17:00:00,local,M,True,89,1.0,0.0,1.0,2.0,0,0
+1584475,2910,Hwang Ui-Jo,Alanyaspor,Konyaspor,Super Lig Turquia,2026-11-27T17:00:00,local,F,True,62,0.0,0.0,0.0,0.0,0,0
+1584475,302392,İ. Kaya,Alanyaspor,Konyaspor,Super Lig Turquia,2026-11-27T17:00:00,local,M,True,45,0.0,0.0,0.0,0.0,1,0
+1584475,282946,Nuno Lima,Alanyaspor,Konyaspor,Super Lig Turquia,2026-11-27T17:00:00,local,D,True,90,0.0,0.0,0.0,1.0,1,0
+1584475,237120,Maestro,Alanyaspor,Konyaspor,Super Lig Turquia,2026-11-27T17:00:00,local,M,True,90,0.0,0.0,0.0,2.0,1,0
+1584475,41975,G. Makouta,Alanyaspor,Konyaspor,Super Lig Turquia,2026-11-27T17:00:00,local,M,True,45,0.0,0.0,1.0,1.0,0,0
+1584475,286825,Y. Özdemir,Alanyaspor,Konyaspor,Super Lig Turquia,2026-11-27T17:00:00,local,D,True,90,0.0,0.0,0.0,0.0,0,0
+1584475,384398,Ruan,Alanyaspor,Konyaspor,Super Lig Turquia,2026-11-27T17:00:00,local,M,True,84,0.0,0.0,0.0,2.0,0,0
+1584475,10476,Paulo Victor,Alanyaspor,Konyaspor,Super Lig Turquia,2026-11-27T17:00:00,local,G,True,90,0.0,0.0,0.0,0.0,1,0
+1584475,285506,Iván Cédric,Alanyaspor,Konyaspor,Super Lig Turquia,2026-11-27T17:00:00,local,F,True,28,0.0,0.0,0.0,0.0,0,0
+1584475,3034,M. Elia,Alanyaspor,Konyaspor,Super Lig Turquia,2026-11-27T17:00:00,local,F,True,45,0.0,0.0,0.0,1.0,1,0
+1584475,38707,Paolo Fernandes,Alanyaspor,Konyaspor,Super Lig Turquia,2026-11-27T17:00:00,local,M,True,1,0.0,0.0,0.0,0.0,0,0
+1584475,371932,B. Gezek,Alanyaspor,Konyaspor,Super Lig Turquia,2026-11-27T17:00:00,local,M,True,45,0.0,0.0,0.0,0.0,0,0
+1584475,134490,E. Keskin,Alanyaspor,Konyaspor,Super Lig Turquia,2026-11-27T17:00:00,local,M,True,6,0.0,0.0,0.0,0.0,0,0
+1584475,119182,R. Baniya,Konyaspor,Alanyaspor,Super Lig Turquia,2026-11-27T17:00:00,visitante,D,True,90,0.0,0.0,0.0,1.0,0,0
+1584475,182422,E. Destan,Konyaspor,Alanyaspor,Super Lig Turquia,2026-11-27T17:00:00,visitante,F,True,71,0.0,0.0,0.0,0.0,0,0
+1584475,8483,J. Dompé,Konyaspor,Alanyaspor,Super Lig Turquia,2026-11-27T17:00:00,visitante,M,True,85,0.0,1.0,1.0,2.0,0,0
+1584475,152845,M. İbrahimoğlu,Konyaspor,Alanyaspor,Super Lig Turquia,2026-11-27T17:00:00,visitante,M,True,90,0.0,0.0,1.0,1.0,0,0
+1584475,18816,A. Masuaku,Konyaspor,Alanyaspor,Super Lig Turquia,2026-11-27T17:00:00,visitante,D,True,90,0.0,0.0,0.0,0.0,0,0
+1584475,144656,J. Muleka,Konyaspor,Alanyaspor,Super Lig Turquia,2026-11-27T17:00:00,visitante,M,True,89,1.0,0.0,1.0,2.0,0,0
+1584475,61810,A. Oğuz,Konyaspor,Alanyaspor,Super Lig Turquia,2026-11-27T17:00:00,visitante,D,True,90,0.0,0.0,0.0,0.0,0,0
+1584475,419517,R.Tóth,Konyaspor,Alanyaspor,Super Lig Turquia,2026-11-27T17:00:00,visitante,M,True,90,0.0,0.0,0.0,1.0,0,0
+1584475,50126,D. Türüç,Konyaspor,Alanyaspor,Super Lig Turquia,2026-11-27T17:00:00,visitante,M,True,71,0.0,0.0,0.0,1.0,0,0
+1584475,50063,U. Yazğılı,Konyaspor,Alanyaspor,Super Lig Turquia,2026-11-27T17:00:00,visitante,D,True,90,0.0,0.0,0.0,2.0,0,0
+1584475,402493,D. Ertaş,Konyaspor,Alanyaspor,Super Lig Turquia,2026-11-27T17:00:00,visitante,G,True,90,0.0,0.0,0.0,0.0,1,0
+1584475,47461,E. Bardhi,Konyaspor,Alanyaspor,Super Lig Turquia,2026-11-27T17:00:00,visitante,M,True,19,0.0,0.0,0.0,1.0,0,0
+1584475,50008,M. Jevtović,Konyaspor,Alanyaspor,Super Lig Turquia,2026-11-27T17:00:00,visitante,M,True,5,0.0,0.0,0.0,0.0,0,0
+1584475,2668,Mostafa Mohamed,Konyaspor,Alanyaspor,Super Lig Turquia,2026-11-27T17:00:00,visitante,F,True,1,1.0,0.0,1.0,1.0,1,0
+1584475,339888,E. Bars,Konyaspor,Alanyaspor,Super Lig Turquia,2026-11-27T17:00:00,visitante,F,True,19,0.0,0.0,0.0,0.0,0,0
+1584482,50202,T. Antalyalı,Rizespor,Kasımpaşa,Super Lig Turquia,2026-11-27T17:00:00,local,M,True,90,0.0,0.0,1.0,1.0,0,0
+1584482,353540,Z. Ariss,Rizespor,Kasımpaşa,Super Lig Turquia,2026-11-27T17:00:00,local,D,True,77,0.0,0.0,0.0,2.0,0,0
+1584482,385601,S. Bakayoko,Rizespor,Kasımpaşa,Super Lig Turquia,2026-11-27T17:00:00,local,D,True,90,0.0,0.0,0.0,0.0,0,0
+1584482,422,A. Kutucu,Rizespor,Kasımpaşa,Super Lig Turquia,2026-11-27T17:00:00,local,M,True,77,0.0,0.0,1.0,3.0,0,0
+1584482,20953,Q. Laçi,Rizespor,Kasımpaşa,Super Lig Turquia,2026-11-27T17:00:00,local,M,True,86,1.0,0.0,2.0,2.0,0,0
+1584482,162418,Adedire Emmanuel  Awokoya-Mebude,Rizespor,Kasımpaşa,Super Lig Turquia,2026-11-27T17:00:00,local,M,True,61,0.0,0.0,0.0,1.0,0,0
+1584482,2335,A. Mocsi,Rizespor,Kasımpaşa,Super Lig Turquia,2026-11-27T17:00:00,local,D,True,90,0.0,0.0,0.0,0.0,0,0
+1584482,180644,I. Olawoyin,Rizespor,Kasımpaşa,Super Lig Turquia,2026-11-27T17:00:00,local,M,True,90,0.0,1.0,0.0,0.0,0,0
+1584482,151943,M. Pala,Rizespor,Kasımpaşa,Super Lig Turquia,2026-11-27T17:00:00,local,D,True,90,0.0,0.0,0.0,0.0,0,0
+1584482,11012,A. Sowe,Rizespor,Kasımpaşa,Super Lig Turquia,2026-11-27T17:00:00,local,F,True,86,0.0,0.0,1.0,4.0,0,0
+1584482,50021,Z. Görgen,Rizespor,Kasımpaşa,Super Lig Turquia,2026-11-27T17:00:00,local,G,True,90,0.0,0.0,0.0,0.0,0,0
+1584482,31499,G. Borrelli,Rizespor,Kasımpaşa,Super Lig Turquia,2026-11-27T17:00:00,local,F,True,13,1.0,0.0,1.0,1.0,0,0
+1584482,383860,E. Bulut,Rizespor,Kasımpaşa,Super Lig Turquia,2026-11-27T17:00:00,local,F,True,29,1.0,0.0,1.0,3.0,0,0
+1584482,353463,M. Diakité,Rizespor,Kasımpaşa,Super Lig Turquia,2026-11-27T17:00:00,local,M,True,4,0.0,0.0,0.0,0.0,1,0
+1584482,138833,D. Varešanović,Rizespor,Kasımpaşa,Super Lig Turquia,2026-11-27T17:00:00,local,M,True,4,0.0,0.0,0.0,0.0,0,0
+1584482,388994,U. Erdem,Rizespor,Kasımpaşa,Super Lig Turquia,2026-11-27T17:00:00,local,D,True,13,0.0,0.0,0.0,0.0,0,0
+1584482,393977,A. Arous,Kasımpaşa,Rizespor,Super Lig Turquia,2026-11-27T17:00:00,visitante,D,True,76,0.0,0.0,0.0,0.0,1,0
+1584482,40592,A. Benedyczak,Kasımpaşa,Rizespor,Super Lig Turquia,2026-11-27T17:00:00,visitante,F,True,90,0.0,0.0,0.0,2.0,0,0
+1584482,717,K. Demirbay,Kasımpaşa,Rizespor,Super Lig Turquia,2026-11-27T17:00:00,visitante,M,True,61,0.0,0.0,1.0,1.0,0,0
+1584482,50067,H. Hajradinović,Kasımpaşa,Rizespor,Super Lig Turquia,2026-11-27T17:00:00,visitante,M,True,90,0.0,1.0,1.0,1.0,0,0
+1584482,178886,M. Ilie,Kasımpaşa,Rizespor,Super Lig Turquia,2026-11-27T17:00:00,visitante,D,True,90,0.0,0.0,0.0,0.0,0,0
+1584482,428299,J. Jessen,Kasımpaşa,Rizespor,Super Lig Turquia,2026-11-27T17:00:00,visitante,D,True,77,0.0,0.0,0.0,0.0,0,0
+1584482,461,A. Kol,Kasımpaşa,Rizespor,Super Lig Turquia,2026-11-27T17:00:00,visitante,M,True,45,0.0,0.0,2.0,2.0,1,0
+1584482,438682,Elson Mendes,Kasımpaşa,Rizespor,Super Lig Turquia,2026-11-27T17:00:00,visitante,M,True,90,1.0,0.0,1.0,3.0,0,0
+1584482,284449,J. Rak-Sakyi,Kasımpaşa,Rizespor,Super Lig Turquia,2026-11-27T17:00:00,visitante,M,True,82,0.0,0.0,0.0,0.0,0,0
+1584482,10563,Cláudio Winck,Kasımpaşa,Rizespor,Super Lig Turquia,2026-11-27T17:00:00,visitante,D,True,90,1.0,0.0,1.0,2.0,0,0
+1584482,1588,A. Gianniotis,Kasımpaşa,Rizespor,Super Lig Turquia,2026-11-27T17:00:00,visitante,G,True,90,0.0,0.0,0.0,0.0,0,0
+1584482,89723,A. Baldursson,Kasımpaşa,Rizespor,Super Lig Turquia,2026-11-27T17:00:00,visitante,M,True,29,0.0,0.0,0.0,0.0,0,0
+1584482,431,Ö. Bayram,Kasımpaşa,Rizespor,Super Lig Turquia,2026-11-27T17:00:00,visitante,D,True,13,0.0,0.0,0.0,0.0,0,0
+1584482,329642,T. Diarra,Kasımpaşa,Rizespor,Super Lig Turquia,2026-11-27T17:00:00,visitante,F,True,45,0.0,0.0,0.0,0.0,0,0
+1584482,2005,G. Yalçın,Kasımpaşa,Rizespor,Super Lig Turquia,2026-11-27T17:00:00,visitante,F,True,8,0.0,0.0,0.0,2.0,0,0
+1584482,489546,Ahmet Taha Dağbaşı,Kasımpaşa,Rizespor,Super Lig Turquia,2026-11-27T17:00:00,visitante,D,True,14,0.0,0.0,0.0,0.0,0,0
+1603086,300,G. Wijnaldum,Al-Ittihad FC,NEOM,Pro League Arabia,2026-11-27T17:30:00,local,M,True,45,0.0,0.0,0.0,2.0,0,0
+1603086,402495,Muath Faqeehi,Al-Ittihad FC,NEOM,Pro League Arabia,2026-11-27T17:30:00,local,D,True,9,0.0,0.0,0.0,0.0,0,0
+1603086,47422,Y. En-Nesyri,Al-Ittihad FC,NEOM,Pro League Arabia,2026-11-27T17:30:00,local,F,True,45,1.0,0.0,1.0,3.0,0,0
+1603086,78583,Ahmed Al Ghamdi,Al-Ittihad FC,NEOM,Pro League Arabia,2026-11-27T17:30:00,local,F,True,45,0.0,0.0,1.0,1.0,1,0
+1603086,2814,P. Rajković,Al-Ittihad FC,NEOM,Pro League Arabia,2026-11-27T17:30:00,local,G,True,90,0.0,0.0,0.0,0.0,0,0
+1603086,44603,Muhannad Al Shanqiti,Al-Ittihad FC,NEOM,Pro League Arabia,2026-11-27T17:30:00,local,D,True,90,0.0,0.0,0.0,0.0,0,0
+1603086,326982,Saad Al Mosa,Al-Ittihad FC,NEOM,Pro League Arabia,2026-11-27T17:30:00,local,D,True,90,0.0,0.0,0.0,1.0,0,0
+1603086,381,Danilo Pereira,Al-Ittihad FC,NEOM,Pro League Arabia,2026-11-27T17:30:00,local,D,True,90,0.0,0.0,0.0,2.0,0,0
+1603086,71272,F. Abdi,Al-Ittihad FC,NEOM,Pro League Arabia,2026-11-27T17:30:00,local,D,True,90,0.0,0.0,0.0,0.0,0,0
+1603086,37121,Mukhtar Ali,Al-Ittihad FC,NEOM,Pro League Arabia,2026-11-27T17:30:00,local,M,True,90,0.0,0.0,0.0,0.0,0,0
+1603086,658,H. Aouar,Al-Ittihad FC,NEOM,Pro League Arabia,2026-11-27T17:30:00,local,M,True,81,0.0,1.0,0.0,2.0,0,0
+1603086,203468,D. Lopy,Al-Ittihad FC,NEOM,Pro League Arabia,2026-11-27T17:30:00,local,M,True,90,0.0,0.0,0.0,1.0,0,0
+1603086,381176,Marwan Al Sahafi,Al-Ittihad FC,NEOM,Pro League Arabia,2026-11-27T17:30:00,local,M,True,45,0.0,0.0,0.0,0.0,1,0
+1603086,395040,G. Ilenikhena,Al-Ittihad FC,NEOM,Pro League Arabia,2026-11-27T17:30:00,local,F,True,45,0.0,0.0,2.0,3.0,0,0
+1603086,244,S. Bergwijn,Al-Ittihad FC,NEOM,Pro League Arabia,2026-11-27T17:30:00,local,M,True,45,0.0,0.0,0.0,2.0,0,0
+1603086,22098,V. Vada,NEOM,Al-Ittihad FC,Pro League Arabia,2026-11-27T17:30:00,visitante,M,True,9,0.0,0.0,1.0,1.0,0,0
+1603086,310785,Mohannad Abu Taha,NEOM,Al-Ittihad FC,Pro League Arabia,2026-11-27T17:30:00,visitante,F,True,90,0.0,0.0,0.0,0.0,0,0
+1603086,197956,Khalil Al Absi,NEOM,Al-Ittihad FC,Pro League Arabia,2026-11-27T17:30:00,visitante,F,True,24,0.0,0.0,0.0,0.0,0,0
+1603086,653228,A. Al Anzi,NEOM,Al-Ittihad FC,Pro League Arabia,2026-11-27T17:30:00,visitante,F,True,9,0.0,0.0,0.0,0.0,0,0
+1603086,542712,A. Al Hassan,NEOM,Al-Ittihad FC,Pro League Arabia,2026-11-27T17:30:00,visitante,M,True,3,0.0,0.0,0.0,0.0,0,0
+1603086,1467,A. Lacazette,NEOM,Al-Ittihad FC,Pro League Arabia,2026-11-27T17:30:00,visitante,F,True,45,0.0,0.0,0.0,2.0,0,0
+1603086,1470,Luís Maximiano,NEOM,Al-Ittihad FC,Pro League Arabia,2026-11-27T17:30:00,visitante,G,True,90,0.0,0.0,0.0,0.0,0,0
+1603086,341233,Abdulmalik Al Oyayari,NEOM,Al-Ittihad FC,Pro League Arabia,2026-11-27T17:30:00,visitante,D,True,90,0.0,0.0,0.0,2.0,0,0
+1603086,22166,M. Sarr,NEOM,Al-Ittihad FC,Pro League Arabia,2026-11-27T17:30:00,visitante,D,True,90,0.0,0.0,0.0,0.0,0,0
+1603086,343359,N. Zézé,NEOM,Al-Ittihad FC,Pro League Arabia,2026-11-27T17:30:00,visitante,D,True,90,0.0,0.0,0.0,0.0,0,0
+1603086,306383,Islam Hawsawi,NEOM,Al-Ittihad FC,Pro League Arabia,2026-11-27T17:30:00,visitante,D,True,81,0.0,0.0,0.0,0.0,0,0
+1603086,439986,Muhannad Al Saad,NEOM,Al-Ittihad FC,Pro League Arabia,2026-11-27T17:30:00,visitante,M,True,66,0.0,0.0,1.0,1.0,0,0
+1603086,43953,Ala Al Hajji,NEOM,Al-Ittihad FC,Pro League Arabia,2026-11-27T17:30:00,visitante,M,True,81,0.0,0.0,0.0,0.0,0,0
+1603086,187953,Faisal Al Ghamdi,NEOM,Al-Ittihad FC,Pro League Arabia,2026-11-27T17:30:00,visitante,M,True,87,0.0,0.0,0.0,1.0,0,0
+1603086,1610,G. Masouras,NEOM,Al-Ittihad FC,Pro League Arabia,2026-11-27T17:30:00,visitante,M,True,90,0.0,0.0,0.0,1.0,0,0
+1603086,44703,Haroune Camara,NEOM,Al-Ittihad FC,Pro League Arabia,2026-11-27T17:30:00,visitante,F,True,45,0.0,0.0,1.0,1.0,0,0
+1552238,40298,O. Zawada,Groningen,Willem II,Eredivisie,2026-11-27T19:00:00,local,F,True,10,0.0,0.0,0.0,0.0,0,0
+1552238,402272,T. Land,Groningen,Willem II,Eredivisie,2026-11-27T19:00:00,local,M,True,24,0.0,0.0,0.0,0.0,0,0
+1552238,191979,J. Ondrejka,Groningen,Willem II,Eredivisie,2026-11-27T19:00:00,local,F,True,24,0.0,0.0,0.0,2.0,0,0
+1552238,36854,E. Vaessen,Groningen,Willem II,Eredivisie,2026-11-27T19:00:00,local,G,True,90,0.0,0.0,0.0,0.0,0,0
+1552238,28733,B. Willumsson,Groningen,Willem II,Eredivisie,2026-11-27T19:00:00,local,F,True,90,0.0,0.0,1.0,5.0,0,0
+1552238,473416,D. van der Werff,Groningen,Willem II,Eredivisie,2026-11-27T19:00:00,local,M,True,66,0.0,0.0,2.0,3.0,0,0
+1552238,392044,T. van Bergen,Groningen,Willem II,Eredivisie,2026-11-27T19:00:00,local,M,True,90,1.0,0.0,5.0,9.0,0,0
+1552238,394608,J. Schreuders,Groningen,Willem II,Eredivisie,2026-11-27T19:00:00,local,M,True,90,0.0,0.0,1.0,5.0,0,0
+1552238,439830,Wouter Prins,Groningen,Willem II,Eredivisie,2026-11-27T19:00:00,local,D,True,66,0.0,0.0,0.0,0.0,0,0
+1552238,30423,H. Hateboer,Groningen,Willem II,Eredivisie,2026-11-27T19:00:00,local,D,True,90,0.0,0.0,0.0,2.0,0,0
+1552238,314267,T. de Jonge,Groningen,Willem II,Eredivisie,2026-11-27T19:00:00,local,M,True,90,0.0,0.0,0.0,4.0,0,0
+1552238,341983,M. Csinger,Groningen,Willem II,Eredivisie,2026-11-27T19:00:00,local,D,True,80,0.0,0.0,0.0,0.0,0,0
+1552238,36925,P. Clement,Groningen,Willem II,Eredivisie,2026-11-27T19:00:00,local,M,True,90,0.0,0.0,0.0,1.0,0,0
+1552238,314264,T. Blokzijl,Groningen,Willem II,Eredivisie,2026-11-27T19:00:00,local,D,True,90,0.0,0.0,0.0,0.0,0,0
+1552238,37157,T. Vilhena,Willem II,Groningen,Eredivisie,2026-11-27T19:00:00,visitante,M,True,90,0.0,0.0,0.0,1.0,0,0
+1552238,36937,V. van Crooij,Willem II,Groningen,Eredivisie,2026-11-27T19:00:00,visitante,M,True,71,0.0,0.0,0.0,0.0,0,0
+1552238,277922,C. Twigt,Willem II,Groningen,Eredivisie,2026-11-27T19:00:00,visitante,M,True,90,1.0,0.0,1.0,1.0,0,0
+1552238,30798,H. ter Avest,Willem II,Groningen,Eredivisie,2026-11-27T19:00:00,visitante,D,True,90,0.0,0.0,0.0,0.0,0,0
+1552238,319915,F. Stam,Willem II,Groningen,Eredivisie,2026-11-27T19:00:00,visitante,D,True,51,0.0,0.0,0.0,0.0,0,0
+1552238,341917,M. Lemmens,Willem II,Groningen,Eredivisie,2026-11-27T19:00:00,visitante,D,True,90,0.0,0.0,1.0,1.0,0,0
+1552238,306701,D. Haen,Willem II,Groningen,Eredivisie,2026-11-27T19:00:00,visitante,F,True,90,0.0,0.0,0.0,2.0,1,0
+1552238,453717,E. Gürbüz,Willem II,Groningen,Eredivisie,2026-11-27T19:00:00,visitante,M,True,71,0.0,0.0,1.0,2.0,0,0
+1552238,312838,M. Dekker,Willem II,Groningen,Eredivisie,2026-11-27T19:00:00,visitante,D,True,90,0.0,0.0,0.0,0.0,0,0
+1552238,38714,M. Delanghe,Willem II,Groningen,Eredivisie,2026-11-27T19:00:00,visitante,G,True,90,0.0,0.0,0.0,0.0,0,0
+1552238,446288,K. Boogaard,Willem II,Groningen,Eredivisie,2026-11-27T19:00:00,visitante,D,True,90,0.0,0.0,0.0,0.0,1,0
+1552238,162463,A. Et-Taïbi,Willem II,Groningen,Eredivisie,2026-11-27T19:00:00,visitante,D,True,19,0.0,0.0,0.0,0.0,0,0
+1552238,361487,J. Slory,Willem II,Groningen,Eredivisie,2026-11-27T19:00:00,visitante,F,True,19,0.0,0.0,0.0,0.0,0,0
+1552238,480393,Per van Loon,Willem II,Groningen,Eredivisie,2026-11-27T19:00:00,visitante,M,True,39,0.0,0.0,1.0,1.0,1,0
+1639839,540968,Leao Tenorio,Delfin SC,Orense SC,Liga Pro Ecuador,2026-11-27T19:00:00,local,F,True,45,0.0,0.0,1.0,1.0,0,0
+1639839,560333,E. Rubio,Delfin SC,Orense SC,Liga Pro Ecuador,2026-11-27T19:00:00,local,D,True,45,0.0,0.0,0.0,0.0,1,0
+1639839,305948,M. Reyes,Delfin SC,Orense SC,Liga Pro Ecuador,2026-11-27T19:00:00,local,D,True,45,0.0,0.0,0.0,0.0,1,0
+1639839,108462,E. Espinoza,Delfin SC,Orense SC,Liga Pro Ecuador,2026-11-27T19:00:00,local,M,True,30,0.0,0.0,1.0,3.0,0,0
+1639839,16611,B. Heras,Delfin SC,Orense SC,Liga Pro Ecuador,2026-11-27T19:00:00,local,G,True,90,0.0,0.0,0.0,0.0,0,0
+1639839,16780,B. Hernández,Delfin SC,Orense SC,Liga Pro Ecuador,2026-11-27T19:00:00,local,D,True,45,0.0,0.0,0.0,0.0,1,0
+1639839,16614,A. Bedoya,Delfin SC,Orense SC,Liga Pro Ecuador,2026-11-27T19:00:00,local,D,True,90,0.0,0.0,0.0,0.0,0,0
+1639839,63955,A. Cisneros,Delfin SC,Orense SC,Liga Pro Ecuador,2026-11-27T19:00:00,local,D,True,60,0.0,0.0,0.0,1.0,1,0
+1639839,409166,E. Zúñiga,Delfin SC,Orense SC,Liga Pro Ecuador,2026-11-27T19:00:00,local,D,True,90,0.0,0.0,0.0,0.0,0,0
+1639839,430101,G. Heredia,Delfin SC,Orense SC,Liga Pro Ecuador,2026-11-27T19:00:00,local,M,True,90,0.0,0.0,3.0,6.0,0,0
+1639839,199724,J. Morocho,Delfin SC,Orense SC,Liga Pro Ecuador,2026-11-27T19:00:00,local,M,True,90,0.0,0.0,1.0,2.0,1,0
+1639839,179487,Jefferson Stalin Arce Mina,Delfin SC,Orense SC,Liga Pro Ecuador,2026-11-27T19:00:00,local,M,True,45,0.0,0.0,0.0,0.0,0,0
+1639839,81181,Danny Gabriel Luna Morán,Delfin SC,Orense SC,Liga Pro Ecuador,2026-11-27T19:00:00,local,M,True,90,0.0,0.0,0.0,1.0,0,0
+1639839,461034,T. Ozaeta,Delfin SC,Orense SC,Liga Pro Ecuador,2026-11-27T19:00:00,local,M,True,45,0.0,0.0,0.0,0.0,0,0
+1639839,129989,F. Ayunta,Delfin SC,Orense SC,Liga Pro Ecuador,2026-11-27T19:00:00,local,F,True,90,0.0,0.0,2.0,2.0,0,0
+1639839,6309,V. Burgoa,Orense SC,Delfin SC,Liga Pro Ecuador,2026-11-27T19:00:00,visitante,M,True,9,0.0,1.0,0.0,0.0,0,0
+1639839,648487,S. Mairongo,Orense SC,Delfin SC,Liga Pro Ecuador,2026-11-27T19:00:00,visitante,M,True,19,0.0,0.0,0.0,0.0,0,0
+1639839,16406,M. Parrales,Orense SC,Delfin SC,Liga Pro Ecuador,2026-11-27T19:00:00,visitante,F,True,19,0.0,0.0,0.0,0.0,1,0
+1639839,354317,B. Quiñonez,Orense SC,Delfin SC,Liga Pro Ecuador,2026-11-27T19:00:00,visitante,D,True,33,0.0,0.0,0.0,1.0,0,0
+1639839,306728,J. Valencia,Orense SC,Delfin SC,Liga Pro Ecuador,2026-11-27T19:00:00,visitante,F,True,45,0.0,0.0,0.0,1.0,0,0
+1639839,199197,R. Silva,Orense SC,Delfin SC,Liga Pro Ecuador,2026-11-27T19:00:00,visitante,G,True,90,0.0,0.0,0.0,0.0,0,0
+1639839,5230,A. Lorenzo,Orense SC,Delfin SC,Liga Pro Ecuador,2026-11-27T19:00:00,visitante,D,True,90,0.0,0.0,0.0,0.0,1,0
+1639839,304838,M. Quiñonez,Orense SC,Delfin SC,Liga Pro Ecuador,2026-11-27T19:00:00,visitante,D,True,90,0.0,0.0,0.0,0.0,1,0
+1639839,16585,Sixto Romario Mina Arroyo,Orense SC,Delfin SC,Liga Pro Ecuador,2026-11-27T19:00:00,visitante,D,True,71,0.0,0.0,0.0,0.0,0,0
+1639839,2576,B. Caicedo,Orense SC,Delfin SC,Liga Pro Ecuador,2026-11-27T19:00:00,visitante,D,True,90,1.0,0.0,1.0,1.0,0,0
+1639839,515250,C. Barrio,Orense SC,Delfin SC,Liga Pro Ecuador,2026-11-27T19:00:00,visitante,D,True,57,0.0,0.0,0.0,0.0,0,0
+1639839,456345,G. Rostagno,Orense SC,Delfin SC,Liga Pro Ecuador,2026-11-27T19:00:00,visitante,M,True,90,1.0,0.0,1.0,2.0,0,0
+1639839,81345,N. Molina,Orense SC,Delfin SC,Liga Pro Ecuador,2026-11-27T19:00:00,visitante,M,True,81,0.0,0.0,0.0,0.0,1,0
+1639839,2586,Á. Mena,Orense SC,Delfin SC,Liga Pro Ecuador,2026-11-27T19:00:00,visitante,M,True,71,0.0,1.0,0.0,1.0,0,0
+1639839,414349,Michael Alessandro Bermúdez Reyes,Orense SC,Delfin SC,Liga Pro Ecuador,2026-11-27T19:00:00,visitante,F,True,45,1.0,0.0,1.0,1.0,0,0
+1575237,169295,K. Hein,Werder Bremen,Borussia Mönchengladbach,Bundesliga,2026-11-27T19:30:00,local,G,True,90,0.0,0.0,0.0,0.0,0,0
+1575237,444984,Mick Schmetgens,Werder Bremen,Borussia Mönchengladbach,Bundesliga,2026-11-27T19:30:00,local,D,True,45,0.0,0.0,0.0,1.0,1,0
+1575237,38798,S. Lynen,Werder Bremen,Borussia Mönchengladbach,Bundesliga,2026-11-27T19:30:00,local,M,True,4,0.0,0.0,0.0,0.0,0,0
+1575237,48497,C. Itten,Werder Bremen,Borussia Mönchengladbach,Bundesliga,2026-11-27T19:30:00,local,F,True,11,0.0,0.0,1.0,1.0,0,0
+1575237,352375,Arthur,Werder Bremen,Borussia Mönchengladbach,Bundesliga,2026-11-27T19:30:00,local,D,True,90,0.0,0.0,0.0,0.0,0,0
+1575237,25011,A. Pieper,Werder Bremen,Borussia Mönchengladbach,Bundesliga,2026-11-27T19:30:00,local,D,True,90,0.0,0.0,1.0,1.0,0,0
+1575237,25314,M. Friedl,Werder Bremen,Borussia Mönchengladbach,Bundesliga,2026-11-27T19:30:00,local,D,True,90,0.0,0.0,0.0,0.0,0,0
+1575237,8673,O. Deman,Werder Bremen,Borussia Mönchengladbach,Bundesliga,2026-11-27T19:30:00,local,D,True,72,0.0,0.0,0.0,3.0,0,0
+1575237,38124,L. Reis,Werder Bremen,Borussia Mönchengladbach,Bundesliga,2026-11-27T19:30:00,local,M,True,90,0.0,0.0,1.0,2.0,0,0
+1575237,161883,Y. Regeer,Werder Bremen,Borussia Mönchengladbach,Bundesliga,2026-11-27T19:30:00,local,M,True,86,0.0,0.0,0.0,0.0,0,0
+1575237,202526,E. Dinkçi,Werder Bremen,Borussia Mönchengladbach,Bundesliga,2026-11-27T19:30:00,local,M,True,90,2.0,0.0,2.0,4.0,0,0
+1575237,331004,Chuky San José,Werder Bremen,Borussia Mönchengladbach,Bundesliga,2026-11-27T19:30:00,local,M,True,79,0.0,0.0,1.0,1.0,0,0
+1575237,623771,P. Erevbenagie,Werder Bremen,Borussia Mönchengladbach,Bundesliga,2026-11-27T19:30:00,local,M,True,45,0.0,0.0,0.0,1.0,0,0
+1575237,25391,N. Füllkrug,Werder Bremen,Borussia Mönchengladbach,Bundesliga,2026-11-27T19:30:00,local,F,True,90,1.0,0.0,1.0,5.0,1,0
+1575237,973,M. Weiser,Werder Bremen,Borussia Mönchengladbach,Bundesliga,2026-11-27T19:30:00,local,D,True,18,0.0,0.0,1.0,1.0,0,0
+1575237,351084,Z. Uno,Borussia Mönchengladbach,Werder Bremen,Bundesliga,2026-11-27T19:30:00,visitante,M,True,84,0.0,1.0,2.0,2.0,0,0
+1575237,280358,J. Castrop,Borussia Mönchengladbach,Werder Bremen,Bundesliga,2026-11-27T19:30:00,visitante,M,True,75,0.0,0.0,0.0,3.0,1,0
+1575237,322627,F. Chiarodia,Borussia Mönchengladbach,Werder Bremen,Bundesliga,2026-11-27T19:30:00,visitante,D,True,90,0.0,0.0,0.0,0.0,0,0
+1575237,31043,K. Diks,Borussia Mönchengladbach,Werder Bremen,Bundesliga,2026-11-27T19:30:00,visitante,D,True,90,1.0,0.0,1.0,1.0,0,0
+1575237,20784,F. Honorat,Borussia Mönchengladbach,Werder Bremen,Bundesliga,2026-11-27T19:30:00,visitante,M,True,84,2.0,0.0,2.0,5.0,0,0
+1575237,106851,S. Machino,Borussia Mönchengladbach,Werder Bremen,Bundesliga,2026-11-27T19:30:00,visitante,F,True,89,0.0,0.0,0.0,1.0,1,0
+1575237,501906,W. Mohya,Borussia Mönchengladbach,Werder Bremen,Bundesliga,2026-11-27T19:30:00,visitante,M,True,90,0.0,1.0,1.0,3.0,0,0
+1575237,25638,F. Neuhaus,Borussia Mönchengladbach,Werder Bremen,Bundesliga,2026-11-27T19:30:00,visitante,M,True,75,0.0,0.0,0.0,2.0,0,0
+1575237,24969,P. Sander,Borussia Mönchengladbach,Werder Bremen,Bundesliga,2026-11-27T19:30:00,visitante,D,True,90,0.0,0.0,0.0,2.0,1,0
+1575237,50852,J. Scally,Borussia Mönchengladbach,Werder Bremen,Bundesliga,2026-11-27T19:30:00,visitante,M,True,90,0.0,0.0,0.0,1.0,0,0
+1575237,90829,D. Batz,Borussia Mönchengladbach,Werder Bremen,Bundesliga,2026-11-27T19:30:00,visitante,G,True,90,0.0,0.0,0.0,0.0,0,0
+1575237,585704,F. Fleck,Borussia Mönchengladbach,Werder Bremen,Bundesliga,2026-11-27T19:30:00,visitante,M,True,6,0.0,0.0,0.0,0.0,0,0
+1575237,162536,D. Herold,Borussia Mönchengladbach,Werder Bremen,Bundesliga,2026-11-27T19:30:00,visitante,D,True,15,0.0,0.0,0.0,0.0,0,0
+1575237,38114,K. Itakura,Borussia Mönchengladbach,Werder Bremen,Bundesliga,2026-11-27T19:30:00,visitante,D,True,6,0.0,0.0,0.0,0.0,0,0
+1575237,26256,T. Kleindienst,Borussia Mönchengladbach,Werder Bremen,Bundesliga,2026-11-27T19:30:00,visitante,F,True,1,0.0,0.0,0.0,0.0,0,0
+1575237,621893,M. Nguefack,Borussia Mönchengladbach,Werder Bremen,Bundesliga,2026-11-27T19:30:00,visitante,M,True,15,0.0,0.0,0.0,0.0,0,0
+1552830,22264,L. Ajorque,Stade Brestois 29,Paris FC,Ligue 1,2026-11-27T19:45:00,local,F,True,90,0.0,0.0,1.0,3.0,0,0
+1552830,39082,E. Selvik,Stade Brestois 29,Paris FC,Ligue 1,2026-11-27T19:45:00,local,G,True,90,0.0,0.0,0.0,0.0,1,0
+1552830,327697,G. Versini,Stade Brestois 29,Paris FC,Ligue 1,2026-11-27T19:45:00,local,F,True,27,0.0,0.0,0.0,0.0,0,0
+1552830,302915,M. Diambou,Stade Brestois 29,Paris FC,Ligue 1,2026-11-27T19:45:00,local,M,True,17,0.0,0.0,0.0,1.0,0,0
+1552830,41323,Mama Baldé,Stade Brestois 29,Paris FC,Ligue 1,2026-11-27T19:45:00,local,F,True,17,0.0,0.0,0.0,2.0,0,0
+1552830,664,L. Tousart,Stade Brestois 29,Paris FC,Ligue 1,2026-11-27T19:45:00,local,D,True,90,0.0,0.0,0.0,0.0,1,0
+1552830,375990,P. Mboup,Stade Brestois 29,Paris FC,Ligue 1,2026-11-27T19:45:00,local,M,True,73,0.0,0.0,1.0,3.0,0,0
+1552830,20558,H. Magnetti,Stade Brestois 29,Paris FC,Ligue 1,2026-11-27T19:45:00,local,M,True,90,0.0,0.0,0.0,0.0,0,0
+1552830,274267,B. Locko,Stade Brestois 29,Paris FC,Ligue 1,2026-11-27T19:45:00,local,D,True,90,0.0,0.0,0.0,0.0,0,0
+1552830,64255,G. Lloris,Stade Brestois 29,Paris FC,Ligue 1,2026-11-27T19:45:00,local,D,True,90,0.0,0.0,0.0,1.0,0,0
+1552830,430816,N. Edjouma,Stade Brestois 29,Paris FC,Ligue 1,2026-11-27T19:45:00,local,M,True,63,0.0,0.0,0.0,2.0,0,0
+1552830,326068,K. Doumbia,Stade Brestois 29,Paris FC,Ligue 1,2026-11-27T19:45:00,local,M,True,73,0.0,1.0,0.0,2.0,0,0
+1552830,128287,J. Chotard,Stade Brestois 29,Paris FC,Ligue 1,2026-11-27T19:45:00,local,M,True,90,0.0,0.0,0.0,2.0,0,0
+1552830,422595,L. Zogbe,Stade Brestois 29,Paris FC,Ligue 1,2026-11-27T19:45:00,local,D,True,90,1.0,0.0,1.0,1.0,0,0
+1552830,2202,H. Traoré,Paris FC,Stade Brestois 29,Ligue 1,2026-11-27T19:45:00,visitante,D,True,80,0.0,0.0,0.0,0.0,0,0
+1552830,22229,J. Ikoné,Paris FC,Stade Brestois 29,Ligue 1,2026-11-27T19:45:00,visitante,F,True,10,0.0,0.0,0.0,0.0,0,0
+1552830,83831,I. Kebbal,Paris FC,Stade Brestois 29,Ligue 1,2026-11-27T19:45:00,visitante,M,True,45,0.0,0.0,0.0,2.0,1,0
+1552830,496896,R. Matondo,Paris FC,Stade Brestois 29,Ligue 1,2026-11-27T19:45:00,visitante,M,True,45,0.0,0.0,0.0,2.0,0,0
+1552830,266013,Otávio,Paris FC,Stade Brestois 29,Ligue 1,2026-11-27T19:45:00,visitante,D,True,10,0.0,0.0,0.0,0.0,0,0
+1552830,505518,E. Zabi,Paris FC,Stade Brestois 29,Ligue 1,2026-11-27T19:45:00,visitante,M,True,17,0.0,0.0,0.0,1.0,0,0
+1552830,90617,L. Sinayoko,Paris FC,Stade Brestois 29,Ligue 1,2026-11-27T19:45:00,visitante,F,True,90,0.0,0.0,3.0,3.0,0,0
+1552830,2781,M. Simon,Paris FC,Stade Brestois 29,Ligue 1,2026-11-27T19:45:00,visitante,M,True,45,0.0,0.0,1.0,3.0,0,0
+1552830,276662,P. Pagis,Paris FC,Stade Brestois 29,Ligue 1,2026-11-27T19:45:00,visitante,M,True,90,0.0,0.0,1.0,2.0,0,0
+1552830,1910,M. Lopez,Paris FC,Stade Brestois 29,Ligue 1,2026-11-27T19:45:00,visitante,M,True,90,0.0,0.0,0.0,0.0,0,0
+1552830,22170,P. Lees-Melou,Paris FC,Stade Brestois 29,Ligue 1,2026-11-27T19:45:00,visitante,M,True,73,0.0,0.0,1.0,1.0,1,0
+1552830,359603,L. Koleosho,Paris FC,Stade Brestois 29,Ligue 1,2026-11-27T19:45:00,visitante,M,True,80,0.0,0.0,2.0,3.0,1,0
+1552830,342063,D. Coppola,Paris FC,Stade Brestois 29,Ligue 1,2026-11-27T19:45:00,visitante,D,True,90,0.0,0.0,0.0,0.0,0,0
+1552830,20869,S. Chergui,Paris FC,Stade Brestois 29,Ligue 1,2026-11-27T19:45:00,visitante,D,True,90,0.0,0.0,0.0,0.0,0,0
+1552830,84218,A. Camara,Paris FC,Stade Brestois 29,Ligue 1,2026-11-27T19:45:00,visitante,D,True,45,0.0,0.0,0.0,0.0,0,0
+1552830,1800,K. Trapp,Paris FC,Stade Brestois 29,Ligue 1,2026-11-27T19:45:00,visitante,G,True,90,0.0,0.0,0.0,1.0,0,0
+1558692,371510,S. Yamada,OH Leuven,Kortrijk,Pro League Belgica,2026-11-27T19:45:00,local,F,True,17,0.0,0.0,0.0,0.0,0,0
+1558692,88,S. Schrijvers,OH Leuven,Kortrijk,Pro League Belgica,2026-11-27T19:45:00,local,M,True,90,0.0,1.0,1.0,1.0,0,0
+1558692,341080,E. Addai,OH Leuven,Kortrijk,Pro League Belgica,2026-11-27T19:45:00,local,F,True,73,0.0,0.0,0.0,3.0,0,0
+1558692,2108,W. Balikwisha,OH Leuven,Kortrijk,Pro League Belgica,2026-11-27T19:45:00,local,F,True,90,0.0,0.0,1.0,1.0,0,0
+1558692,187947,W. George,OH Leuven,Kortrijk,Pro League Belgica,2026-11-27T19:45:00,local,M,True,73,0.0,0.0,0.0,1.0,0,0
+1558692,46968,Óscar Gil,OH Leuven,Kortrijk,Pro League Belgica,2026-11-27T19:45:00,local,M,True,90,0.0,0.0,1.0,4.0,0,0
+1558692,162538,J. Lawrence,OH Leuven,Kortrijk,Pro League Belgica,2026-11-27T19:45:00,local,D,True,81,1.0,0.0,2.0,3.0,1,0
+1558692,392412,R. Mirisola,OH Leuven,Kortrijk,Pro League Belgica,2026-11-27T19:45:00,local,F,True,90,1.0,0.0,2.0,5.0,0,0
+1558692,322879,R. Nyakossi,OH Leuven,Kortrijk,Pro League Belgica,2026-11-27T19:45:00,local,D,True,90,0.0,0.0,0.0,1.0,0,0
+1558692,450485,D. Opoku,OH Leuven,Kortrijk,Pro League Belgica,2026-11-27T19:45:00,local,M,True,89,0.0,0.0,0.0,0.0,0,0
+1558692,8612,E. Pletinckx,OH Leuven,Kortrijk,Pro League Belgica,2026-11-27T19:45:00,local,D,True,90,0.0,0.0,1.0,4.0,0,0
+1558692,282903,D. van den Heuvel,OH Leuven,Kortrijk,Pro League Belgica,2026-11-27T19:45:00,local,G,True,90,0.0,0.0,0.0,0.0,0,0
+1558692,33101,T. Ogiwara,OH Leuven,Kortrijk,Pro League Belgica,2026-11-27T19:45:00,local,D,True,1,0.0,0.0,0.0,0.0,0,0
+1558692,129172,K. Vaesen,OH Leuven,Kortrijk,Pro League Belgica,2026-11-27T19:45:00,local,F,True,9,0.0,0.0,0.0,0.0,0,0
+1558692,8487,B. Verstraete,OH Leuven,Kortrijk,Pro League Belgica,2026-11-27T19:45:00,local,M,True,17,0.0,0.0,0.0,0.0,0,0
+1558692,201796,J. Roche,Kortrijk,OH Leuven,Pro League Belgica,2026-11-27T19:45:00,visitante,M,True,90,0.0,0.0,0.0,0.0,0,0
+1558692,551304,T. Alliet,Kortrijk,OH Leuven,Pro League Belgica,2026-11-27T19:45:00,visitante,G,True,90,0.0,0.0,0.0,0.0,0,0
+1558692,20673,T. Ambrose,Kortrijk,OH Leuven,Pro League Belgica,2026-11-27T19:45:00,visitante,F,True,45,0.0,0.0,1.0,1.0,0,0
+1558692,332737,M. Anderson,Kortrijk,OH Leuven,Pro League Belgica,2026-11-27T19:45:00,visitante,M,True,90,0.0,0.0,0.0,0.0,1,0
+1558692,8482,B. Dejaegere,Kortrijk,OH Leuven,Pro League Belgica,2026-11-27T19:45:00,visitante,M,True,90,0.0,0.0,0.0,1.0,1,0
+1558692,191138,A. Drouhin,Kortrijk,OH Leuven,Pro League Belgica,2026-11-27T19:45:00,visitante,D,True,90,0.0,0.0,0.0,0.0,0,0
+1558692,515771,Mohamed Fofana,Kortrijk,OH Leuven,Pro League Belgica,2026-11-27T19:45:00,visitante,M,True,90,0.0,0.0,0.0,0.0,0,0
+1558692,20817,G. Koyalipou,Kortrijk,OH Leuven,Pro League Belgica,2026-11-27T19:45:00,visitante,F,True,90,1.0,0.0,1.0,4.0,0,0
+1558692,319010,K. Masui,Kortrijk,OH Leuven,Pro League Belgica,2026-11-27T19:45:00,visitante,F,True,82,0.0,0.0,0.0,1.0,0,0
+1558692,364048,Harrison Murray-Campbell,Kortrijk,OH Leuven,Pro League Belgica,2026-11-27T19:45:00,visitante,D,True,90,0.0,0.0,0.0,0.0,0,0
+1558692,379116,J. Ndjeungoue,Kortrijk,OH Leuven,Pro League Belgica,2026-11-27T19:45:00,visitante,D,True,90,1.0,0.0,1.0,1.0,0,0
+1558692,430077,S. Campbell,Kortrijk,OH Leuven,Pro League Belgica,2026-11-27T19:45:00,visitante,F,True,45,0.0,0.0,0.0,2.0,0,0
+1558692,8790,J. Van Landschoot,Kortrijk,OH Leuven,Pro League Belgica,2026-11-27T19:45:00,visitante,F,True,8,0.0,0.0,0.0,0.0,0,0
+1550216,57446,A. Adams,Venezia,Bologna,Serie A,2026-11-27T19:45:00,local,F,True,70,0.0,0.0,0.0,2.0,0,0
+1550216,51266,G. Busio,Venezia,Bologna,Serie A,2026-11-27T19:45:00,local,M,True,58,0.0,0.0,0.0,1.0,0,0
+1550216,275394,A. Hainaut,Venezia,Bologna,Serie A,2026-11-27T19:45:00,local,M,True,90,0.0,0.0,0.0,1.0,1,0
+1550216,326183,R. Halhal,Venezia,Bologna,Serie A,2026-11-27T19:45:00,local,D,True,90,0.0,0.0,0.0,0.0,0,0
+1550216,37144,R. Haps,Venezia,Bologna,Serie A,2026-11-27T19:45:00,local,M,True,90,0.0,0.0,0.0,2.0,0,0
+1550216,774,Juan Jesus,Venezia,Bologna,Serie A,2026-11-27T19:45:00,local,D,True,90,0.0,0.0,0.0,1.0,1,0
+1550216,421807,M. Moreno,Venezia,Bologna,Serie A,2026-11-27T19:45:00,local,D,True,76,0.0,0.0,0.0,1.0,0,0
+1550216,107153,Kike Pérez,Venezia,Bologna,Serie A,2026-11-27T19:45:00,local,M,True,76,0.0,0.0,1.0,1.0,0,0
+1550216,1014,S. Sohm,Venezia,Bologna,Serie A,2026-11-27T19:45:00,local,M,True,90,0.0,0.0,0.0,0.0,0,0
+1550216,25414,J. Yeboah,Venezia,Bologna,Serie A,2026-11-27T19:45:00,local,F,True,70,0.0,0.0,2.0,3.0,0,0
+1550216,162445,F. Stanković,Venezia,Bologna,Serie A,2026-11-27T19:45:00,local,G,True,90,0.0,0.0,0.0,0.0,0,0
+1550216,25061,A. Bella-Kotchap,Venezia,Bologna,Serie A,2026-11-27T19:45:00,local,D,True,14,0.0,0.0,0.0,0.0,0,0
+1550216,342025,M. Dagasso,Venezia,Bologna,Serie A,2026-11-27T19:45:00,local,M,True,14,0.0,0.0,0.0,0.0,0,0
+1550216,28744,Þ. Helgason,Venezia,Bologna,Serie A,2026-11-27T19:45:00,local,M,True,32,0.0,0.0,1.0,1.0,0,0
+1550216,26438,L. Lauberbach,Venezia,Bologna,Serie A,2026-11-27T19:45:00,local,F,True,20,0.0,0.0,1.0,1.0,0,0
+1550216,318546,A. Rrahmani,Venezia,Bologna,Serie A,2026-11-27T19:45:00,local,F,True,20,0.0,0.0,0.0,0.0,1,0
+1550216,30440,R. Piccoli,Bologna,Venezia,Serie A,2026-11-27T19:45:00,visitante,F,True,24,0.0,0.0,1.0,2.0,0,0
+1550216,2998,Ł. Skorupski,Bologna,Venezia,Serie A,2026-11-27T19:45:00,visitante,G,True,90,0.0,0.0,0.0,0.0,0,0
+1550216,295223,R. Alhassane,Bologna,Venezia,Serie A,2026-11-27T19:45:00,visitante,M,True,90,0.0,0.0,0.0,1.0,0,0
+1550216,873,F. Bernardeschi,Bologna,Venezia,Serie A,2026-11-27T19:45:00,visitante,F,True,56,0.0,0.0,0.0,1.0,0,0
+1550216,31099,N. Casale,Bologna,Venezia,Serie A,2026-11-27T19:45:00,visitante,D,True,90,0.0,0.0,1.0,1.0,0,0
+1550216,44814,L. Ferguson,Bologna,Venezia,Serie A,2026-11-27T19:45:00,visitante,M,True,90,0.0,0.0,1.0,1.0,0,0
+1550216,346866,S. Mbangula,Bologna,Venezia,Serie A,2026-11-27T19:45:00,visitante,F,True,56,0.0,0.0,0.0,0.0,0,0
+1550216,30542,J. Odgaard,Bologna,Venezia,Serie A,2026-11-27T19:45:00,visitante,F,True,66,0.0,0.0,1.0,2.0,1,0
+1550216,31273,T. Pobega,Bologna,Venezia,Serie A,2026-11-27T19:45:00,visitante,M,True,88,0.0,0.0,1.0,1.0,0,0
+1550216,204043,A. Theate,Bologna,Venezia,Serie A,2026-11-27T19:45:00,visitante,D,True,90,0.0,0.0,1.0,1.0,0,0
+1550216,287564,M. Vitík,Bologna,Venezia,Serie A,2026-11-27T19:45:00,visitante,D,True,45,0.0,0.0,0.0,0.0,1,0
+1550216,128461,N. Zortea,Bologna,Venezia,Serie A,2026-11-27T19:45:00,visitante,M,True,90,0.0,0.0,0.0,2.0,1,0
+1550216,30438,N. Cambiaghi,Bologna,Venezia,Serie A,2026-11-27T19:45:00,visitante,F,True,34,0.0,0.0,0.0,1.0,0,0
+1550216,887,M. Darmian,Bologna,Venezia,Serie A,2026-11-27T19:45:00,visitante,D,True,45,0.0,0.0,0.0,0.0,0,0
+1550216,606953,M. Libra,Bologna,Venezia,Serie A,2026-11-27T19:45:00,visitante,M,True,2,0.0,0.0,0.0,0.0,0,0
+1550216,30488,R. Orsolini,Bologna,Venezia,Serie A,2026-11-27T19:45:00,visitante,F,True,34,0.0,0.0,0.0,0.0,0,0
+1570468,504605,Nacho Pérez,Levante,Racing Santander,La Liga,2026-11-27T20:00:00,local,D,True,90,0.0,0.0,0.0,0.0,0,0
+1570468,734,Dela,Levante,Racing Santander,La Liga,2026-11-27T20:00:00,local,D,True,90,0.0,0.0,0.0,3.0,0,0
+1570468,1567,A. Mandi,Levante,Racing Santander,La Liga,2026-11-27T20:00:00,local,D,True,90,0.0,0.0,0.0,0.0,0,0
+1570468,668134,M. Santos,Levante,Racing Santander,La Liga,2026-11-27T20:00:00,local,D,True,90,0.0,0.0,0.0,2.0,0,0
+1570468,182603,Jon Ander Olasagasti,Levante,Racing Santander,La Liga,2026-11-27T20:00:00,local,M,True,90,0.0,0.0,1.0,2.0,1,0
+1570468,106727,Oriol Rey,Levante,Racing Santander,La Liga,2026-11-27T20:00:00,local,M,True,50,0.0,1.0,0.0,2.0,0,0
+1570468,391131,Reque,Levante,Racing Santander,La Liga,2026-11-27T20:00:00,local,M,True,88,0.0,0.0,0.0,2.0,1,0
+1570468,46790,Víctor García,Levante,Racing Santander,La Liga,2026-11-27T20:00:00,local,F,True,75,0.0,0.0,0.0,1.0,0,0
+1570468,192032,Iván Romero,Levante,Racing Santander,La Liga,2026-11-27T20:00:00,local,F,True,75,1.0,0.0,1.0,4.0,0,0
+1570468,362750,T. Fernández,Levante,Racing Santander,La Liga,2026-11-27T20:00:00,local,F,True,90,0.0,0.0,0.0,3.0,0,0
+1570468,2741,M. Ryan,Levante,Racing Santander,La Liga,2026-11-27T20:00:00,local,G,True,90,0.0,0.0,0.0,0.0,0,0
+1570468,47225,Brugui,Levante,Racing Santander,La Liga,2026-11-27T20:00:00,local,M,True,15,0.0,0.0,1.0,3.0,0,0
+1570468,161893,E. Bardeli,Levante,Racing Santander,La Liga,2026-11-27T20:00:00,local,M,True,40,0.0,0.0,0.0,0.0,0,0
+1570468,378284,Etta Eyong,Levante,Racing Santander,La Liga,2026-11-27T20:00:00,local,F,True,15,0.0,0.0,0.0,1.0,0,0
+1570468,482302,Yanis Musuayi,Levante,Racing Santander,La Liga,2026-11-27T20:00:00,local,F,True,2,0.0,0.0,0.0,0.0,0,0
+1570468,104853,Asier Villalibre,Racing Santander,Levante,La Liga,2026-11-27T20:00:00,visitante,F,True,11,0.0,0.0,1.0,1.0,0,0
+1570468,609875,A. Vallecillo,Racing Santander,Levante,La Liga,2026-11-27T20:00:00,visitante,M,True,1,0.0,0.0,0.0,0.0,0,0
+1570468,41157,André Almeida,Racing Santander,Levante,La Liga,2026-11-27T20:00:00,visitante,M,True,29,0.0,1.0,0.0,0.0,0,0
+1570468,629323,H. Perez,Racing Santander,Levante,La Liga,2026-11-27T20:00:00,visitante,F,True,29,0.0,0.0,1.0,1.0,0,0
+1570468,443163,Pablo García,Racing Santander,Levante,La Liga,2026-11-27T20:00:00,visitante,F,True,29,2.0,0.0,2.0,2.0,0,0
+1570468,183848,Julen Agirrezabala,Racing Santander,Levante,La Liga,2026-11-27T20:00:00,visitante,G,True,90,0.0,0.0,0.0,0.0,0,0
+1570468,46734,Pablo Ramón,Racing Santander,Levante,La Liga,2026-11-27T20:00:00,visitante,D,True,90,0.0,0.0,0.0,1.0,0,0
+1570468,415064,Pedro Felipe,Racing Santander,Levante,La Liga,2026-11-27T20:00:00,visitante,D,True,61,0.0,0.0,0.0,0.0,1,0
+1570468,343316,J. Belocian,Racing Santander,Levante,La Liga,2026-11-27T20:00:00,visitante,D,True,90,0.0,0.0,0.0,0.0,0,0
+1570468,482469,Jorge Salinas,Racing Santander,Levante,La Liga,2026-11-27T20:00:00,visitante,D,True,90,0.0,1.0,0.0,0.0,0,0
+1570468,309388,M. Prati,Racing Santander,Levante,La Liga,2026-11-27T20:00:00,visitante,M,True,61,0.0,0.0,0.0,0.0,0,0
+1570468,1700,Iván Martín,Racing Santander,Levante,La Liga,2026-11-27T20:00:00,visitante,M,True,90,0.0,0.0,0.0,0.0,0,0
+1570468,441223,Iker Luque,Racing Santander,Levante,La Liga,2026-11-27T20:00:00,visitante,M,True,79,0.0,0.0,0.0,1.0,1,0
+1570468,1570,Sergio Canales,Racing Santander,Levante,La Liga,2026-11-27T20:00:00,visitante,M,True,61,0.0,0.0,0.0,0.0,0,0
+1570468,47293,Iñigo Vicente,Racing Santander,Levante,La Liga,2026-11-27T20:00:00,visitante,M,True,90,0.0,1.0,1.0,3.0,0,0
+1570468,457101,M. Zabiri,Racing Santander,Levante,La Liga,2026-11-27T20:00:00,visitante,F,True,89,1.0,0.0,3.0,6.0,0,0
+1557485,362711,Jair,Nottingham Forest,Chelsea,Premier League,2026-11-27T20:00:00,local,D,True,90,0.0,0.0,0.0,0.0,0,0
+1557485,2919,M. Sels,Nottingham Forest,Chelsea,Premier League,2026-11-27T20:00:00,local,G,True,90,0.0,0.0,0.0,0.0,0,0
+1557485,18931,C. Wood,Nottingham Forest,Chelsea,Premier League,2026-11-27T20:00:00,local,F,True,6,0.0,0.0,0.0,0.0,0,0
+1557485,48648,D. Ndoye,Nottingham Forest,Chelsea,Premier League,2026-11-27T20:00:00,local,F,True,18,0.0,0.0,0.0,0.0,0,0
+1557485,19305,R. Yates,Nottingham Forest,Chelsea,Premier League,2026-11-27T20:00:00,local,M,True,1,0.0,0.0,0.0,0.0,0,0
+1557485,22149,I. Sangaré,Nottingham Forest,Chelsea,Premier League,2026-11-27T20:00:00,local,M,True,6,0.0,0.0,0.0,0.0,1,0
+1557485,18746,M. Gibbs-White,Nottingham Forest,Chelsea,Premier League,2026-11-27T20:00:00,local,M,True,90,2.0,0.0,2.0,5.0,0,0
+1557485,9366,Igor Jesus,Nottingham Forest,Chelsea,Premier League,2026-11-27T20:00:00,local,M,True,72,1.0,0.0,1.0,1.0,0,0
+1557485,138780,N. Williams,Nottingham Forest,Chelsea,Premier League,2026-11-27T20:00:00,local,M,True,90,0.0,0.0,0.0,0.0,0,0
+1557485,1095,X. Schlager,Nottingham Forest,Chelsea,Premier League,2026-11-27T20:00:00,local,M,True,84,0.0,1.0,0.0,0.0,0,0
+1557485,158697,J. McAtee,Nottingham Forest,Chelsea,Premier League,2026-11-27T20:00:00,local,M,True,89,0.0,0.0,2.0,2.0,0,0
+1557485,13736,D. Muñoz,Nottingham Forest,Chelsea,Premier League,2026-11-27T20:00:00,local,M,True,90,0.0,1.0,0.0,0.0,0,0
+1557485,2817,N. Milenković,Nottingham Forest,Chelsea,Premier League,2026-11-27T20:00:00,local,D,True,90,0.0,0.0,0.0,0.0,0,0
+1557485,363695,Murillo,Nottingham Forest,Chelsea,Premier League,2026-11-27T20:00:00,local,D,True,90,0.0,0.0,1.0,1.0,0,0
+1557485,161948,L. Delap,Nottingham Forest,Chelsea,Premier League,2026-11-27T20:00:00,local,F,True,84,0.0,0.0,1.0,1.0,1,0
+1557485,1469,D. Welbeck,Chelsea,Nottingham Forest,Premier League,2026-11-27T20:00:00,visitante,F,True,45,0.0,0.0,0.0,0.0,0,0
+1557485,152953,L. Colwill,Chelsea,Nottingham Forest,Premier League,2026-11-27T20:00:00,visitante,D,True,34,0.0,0.0,0.0,0.0,0,0
+1557485,383018,M. Palestra,Chelsea,Nottingham Forest,Premier League,2026-11-27T20:00:00,visitante,D,True,5,0.0,0.0,0.0,0.0,0,0
+1557485,419582,Geovany Tcherno Quenda,Chelsea,Nottingham Forest,Premier League,2026-11-27T20:00:00,visitante,M,True,5,0.0,0.0,1.0,1.0,0,0
+1557485,203762,E. Emegha,Chelsea,Nottingham Forest,Premier League,2026-11-27T20:00:00,visitante,F,True,45,2.0,0.0,2.0,2.0,0,0
+1557485,19170,M. Rogers,Chelsea,Nottingham Forest,Premier League,2026-11-27T20:00:00,visitante,M,True,90,0.0,0.0,0.0,2.0,0,0
+1557485,152982,C. Palmer,Chelsea,Nottingham Forest,Premier League,2026-11-27T20:00:00,visitante,M,True,90,0.0,0.0,0.0,0.0,0,0
+1557485,1864,Pedro Neto,Chelsea,Nottingham Forest,Premier League,2026-11-27T20:00:00,visitante,M,True,90,0.0,1.0,0.0,1.0,1,0
+1557485,282125,R. Lavia,Chelsea,Nottingham Forest,Premier League,2026-11-27T20:00:00,visitante,M,True,90,0.0,0.0,0.0,3.0,0,0
+1557485,292,J. Henderson,Chelsea,Nottingham Forest,Premier League,2026-11-27T20:00:00,visitante,M,True,85,0.0,0.0,0.0,0.0,1,0
+1557485,181734,Pep Chavarría,Chelsea,Nottingham Forest,Premier League,2026-11-27T20:00:00,visitante,D,True,90,0.0,0.0,0.0,0.0,0,0
+1557485,116117,M. Caicedo,Chelsea,Nottingham Forest,Premier League,2026-11-27T20:00:00,visitante,D,True,90,0.0,0.0,0.0,0.0,0,0
+1557485,22094,W. Fofana,Chelsea,Nottingham Forest,Premier League,2026-11-27T20:00:00,visitante,D,True,56,0.0,0.0,0.0,0.0,1,0
+1557485,366735,Joshua Kofi Acheampong,Chelsea,Nottingham Forest,Premier League,2026-11-27T20:00:00,visitante,D,True,85,0.0,0.0,0.0,0.0,0,0
+1557485,19599,E. Martínez,Chelsea,Nottingham Forest,Premier League,2026-11-27T20:00:00,visitante,G,True,90,0.0,0.0,0.0,0.0,0,0
+1575551,280368,S. Bamba,Maritimo,Nacional,Primeira Liga,2026-11-27T20:15:00,local,F,True,25,1.0,0.0,2.0,2.0,0,0
+1575551,152933,Nilton Varela,Maritimo,Nacional,Primeira Liga,2026-11-27T20:15:00,local,D,True,25,0.0,0.0,0.0,1.0,0,0
+1575551,48637,M. Dominguez,Maritimo,Nacional,Primeira Liga,2026-11-27T20:15:00,local,M,True,16,0.0,0.0,0.0,0.0,0,0
+1575551,334117,Maurice Osei Boakye,Maritimo,Nacional,Primeira Liga,2026-11-27T20:15:00,local,F,True,45,0.0,0.0,1.0,3.0,1,0
+1575551,22347,M. Bassouamina,Maritimo,Nacional,Primeira Liga,2026-11-27T20:15:00,local,F,True,6,0.0,0.0,0.0,2.0,0,0
+1575551,179996,Fran Vieites,Maritimo,Nacional,Primeira Liga,2026-11-27T20:15:00,local,G,True,90,0.0,0.0,0.0,0.0,0,0
+1575551,10300,Igor Julião,Maritimo,Nacional,Primeira Liga,2026-11-27T20:15:00,local,D,True,90,0.0,0.0,0.0,0.0,0,0
+1575551,42002,Romain Correia,Maritimo,Nacional,Primeira Liga,2026-11-27T20:15:00,local,D,True,89,0.0,0.0,0.0,1.0,0,1
+1575551,324234,G. Szalai,Maritimo,Nacional,Primeira Liga,2026-11-27T20:15:00,local,D,True,90,0.0,0.0,0.0,1.0,1,0
+1575551,41522,Paulo Henrique,Maritimo,Nacional,Primeira Liga,2026-11-27T20:15:00,local,D,True,65,0.0,0.0,0.0,0.0,1,0
+1575551,281416,Rodrigo Andrade,Maritimo,Nacional,Primeira Liga,2026-11-27T20:15:00,local,M,True,74,0.0,0.0,0.0,0.0,0,0
+1575551,76933,V. Danilović,Maritimo,Nacional,Primeira Liga,2026-11-27T20:15:00,local,M,True,90,0.0,1.0,0.0,1.0,0,0
+1575551,163416,M. Diouri,Maritimo,Nacional,Primeira Liga,2026-11-27T20:15:00,local,M,True,65,0.0,0.0,0.0,0.0,0,0
+1575551,41553,Raphael Guzzo,Maritimo,Nacional,Primeira Liga,2026-11-27T20:15:00,local,M,True,45,0.0,0.0,0.0,0.0,0,0
+1575551,348326,Martín Tejón,Maritimo,Nacional,Primeira Liga,2026-11-27T20:15:00,local,M,True,90,0.0,0.0,1.0,3.0,0,0
+1575551,182167,Adrián Butzke,Maritimo,Nacional,Primeira Liga,2026-11-27T20:15:00,local,F,True,84,0.0,0.0,0.0,0.0,0,0
+1575551,129794,Matchoi Djaló,Nacional,Maritimo,Primeira Liga,2026-11-27T20:15:00,visitante,M,True,20,0.0,0.0,0.0,0.0,1,0
+1575551,161703,S. Gavriel,Nacional,Maritimo,Primeira Liga,2026-11-27T20:15:00,visitante,M,True,23,0.0,0.0,1.0,1.0,0,0
+1575551,41667,José Gomes,Nacional,Maritimo,Primeira Liga,2026-11-27T20:15:00,visitante,D,True,31,0.0,0.0,0.0,0.0,0,0
+1575551,379505,A. Obando,Nacional,Maritimo,Primeira Liga,2026-11-27T20:15:00,visitante,F,True,20,0.0,0.0,0.0,0.0,0,0
+1575551,145539,Wesley Gasolina,Nacional,Maritimo,Primeira Liga,2026-11-27T20:15:00,visitante,D,True,23,0.0,0.0,0.0,0.0,0,0
+1575551,437099,Renato Bellucci,Nacional,Maritimo,Primeira Liga,2026-11-27T20:15:00,visitante,G,True,90,0.0,0.0,0.0,0.0,1,0
+1575551,371928,M. Jensen,Nacional,Maritimo,Primeira Liga,2026-11-27T20:15:00,visitante,D,True,67,1.0,0.0,1.0,1.0,0,0
+1575551,378983,Francisco Gonçalves,Nacional,Maritimo,Primeira Liga,2026-11-27T20:15:00,visitante,D,True,90,0.0,0.0,0.0,0.0,1,0
+1575551,309730,Zé Vitor,Nacional,Maritimo,Primeira Liga,2026-11-27T20:15:00,visitante,D,True,90,0.0,0.0,1.0,1.0,0,0
+1575551,297142,W. Kokolo,Nacional,Maritimo,Primeira Liga,2026-11-27T20:15:00,visitante,D,True,59,0.0,0.0,0.0,0.0,1,0
+1575551,162212,Miguel Baeza,Nacional,Maritimo,Primeira Liga,2026-11-27T20:15:00,visitante,M,True,90,0.0,1.0,0.0,1.0,1,0
+1575551,238562,Matheus Dias,Nacional,Maritimo,Primeira Liga,2026-11-27T20:15:00,visitante,M,True,90,0.0,0.0,0.0,0.0,0,0
+1575551,49603,C. Labidi,Nacional,Maritimo,Primeira Liga,2026-11-27T20:15:00,visitante,M,True,90,0.0,1.0,0.0,0.0,0,0
+1575551,437774,Pablo Ruan,Nacional,Maritimo,Primeira Liga,2026-11-27T20:15:00,visitante,F,True,67,0.0,0.0,0.0,0.0,0,0
+1575551,459059,N. Kader,Nacional,Maritimo,Primeira Liga,2026-11-27T20:15:00,visitante,F,True,70,0.0,0.0,0.0,0.0,0,0
+1575551,34598,Song Min-Kyu,Nacional,Maritimo,Primeira Liga,2026-11-27T20:15:00,visitante,F,True,70,1.0,0.0,1.0,4.0,0,0
+1639840,59206,F. Ferrero,Deportivo Cuenca,Manta FC,Liga Pro Ecuador,2026-11-27T21:30:00,local,G,True,90,0.0,0.0,0.0,0.0,0,0
+1639840,289428,G. Nardelli,Deportivo Cuenca,Manta FC,Liga Pro Ecuador,2026-11-27T21:30:00,local,D,True,90,0.0,0.0,0.0,2.0,0,0
+1639840,129996,P. Boolsen,Deportivo Cuenca,Manta FC,Liga Pro Ecuador,2026-11-27T21:30:00,local,D,True,90,0.0,0.0,0.0,0.0,0,0
+1639840,451012,S. Postel,Deportivo Cuenca,Manta FC,Liga Pro Ecuador,2026-11-27T21:30:00,local,D,True,90,0.0,0.0,0.0,0.0,0,0
+1639840,354052,Yeltzin Hernán Erique Villigua,Deportivo Cuenca,Manta FC,Liga Pro Ecuador,2026-11-27T21:30:00,local,M,True,81,0.0,0.0,0.0,0.0,0,0
+1639840,289463,M. Maccari,Deportivo Cuenca,Manta FC,Liga Pro Ecuador,2026-11-27T21:30:00,local,M,True,90,0.0,0.0,0.0,0.0,1,0
+1639840,16420,C. Arboleda,Deportivo Cuenca,Manta FC,Liga Pro Ecuador,2026-11-27T21:30:00,local,D,True,90,0.0,1.0,1.0,1.0,0,0
+1639840,282406,Melvin Fabricio Díaz Canencia,Deportivo Cuenca,Manta FC,Liga Pro Ecuador,2026-11-27T21:30:00,local,M,True,64,1.0,0.0,2.0,3.0,0,0
+1639840,433625,David González,Deportivo Cuenca,Manta FC,Liga Pro Ecuador,2026-11-27T21:30:00,local,M,True,90,0.0,0.0,1.0,2.0,0,0
+1639840,16481,É. Vega,Deportivo Cuenca,Manta FC,Liga Pro Ecuador,2026-11-27T21:30:00,local,M,True,9,0.0,0.0,0.0,0.0,0,0
+1639840,16595,J. Ordoñez,Deportivo Cuenca,Manta FC,Liga Pro Ecuador,2026-11-27T21:30:00,local,F,True,26,0.0,0.0,1.0,2.0,0,0
+1639840,486403,M. Klimowicz,Deportivo Cuenca,Manta FC,Liga Pro Ecuador,2026-11-27T21:30:00,local,F,True,9,1.0,0.0,1.0,1.0,0,0
+1639840,478984,J. Mejia,Deportivo Cuenca,Manta FC,Liga Pro Ecuador,2026-11-27T21:30:00,local,M,True,20,1.0,0.0,1.0,2.0,0,0
+1639840,5542,Lucas Eduardo Mancinelli,Deportivo Cuenca,Manta FC,Liga Pro Ecuador,2026-11-27T21:30:00,local,M,True,70,0.0,0.0,0.0,0.0,0,0
+1639840,575486,C. Benalcazar,Deportivo Cuenca,Manta FC,Liga Pro Ecuador,2026-11-27T21:30:00,local,F,True,81,0.0,1.0,1.0,2.0,1,0
+1639840,101861,J. Vergés,Manta FC,Deportivo Cuenca,Liga Pro Ecuador,2026-11-27T21:30:00,visitante,M,True,18,0.0,0.0,0.0,1.0,0,0
+1639840,374137,M. Valencia,Manta FC,Deportivo Cuenca,Liga Pro Ecuador,2026-11-27T21:30:00,visitante,F,True,18,0.0,0.0,0.0,0.0,0,0
+1639840,296105,Jefferson Alberto Troya Vera,Manta FC,Deportivo Cuenca,Liga Pro Ecuador,2026-11-27T21:30:00,visitante,M,True,30,0.0,0.0,0.0,0.0,1,0
+1639840,459829,Josué Chala,Manta FC,Deportivo Cuenca,Liga Pro Ecuador,2026-11-27T21:30:00,visitante,M,True,56,0.0,0.0,0.0,0.0,0,0
+1639840,81324,José Enrique Angulo Caicedo,Manta FC,Deportivo Cuenca,Liga Pro Ecuador,2026-11-27T21:30:00,visitante,F,True,30,0.0,0.0,0.0,0.0,0,0
+1639840,16701,W. Chávez,Manta FC,Deportivo Cuenca,Liga Pro Ecuador,2026-11-27T21:30:00,visitante,G,True,90,0.0,0.0,0.0,0.0,0,0
+1639840,311359,O. Moscarelli,Manta FC,Deportivo Cuenca,Liga Pro Ecuador,2026-11-27T21:30:00,visitante,D,True,54,0.0,0.0,0.0,0.0,0,1
+1639840,410148,J. Nazareno,Manta FC,Deportivo Cuenca,Liga Pro Ecuador,2026-11-27T21:30:00,visitante,D,True,90,0.0,0.0,0.0,0.0,0,0
+1639840,16231,M. Ortíz,Manta FC,Deportivo Cuenca,Liga Pro Ecuador,2026-11-27T21:30:00,visitante,D,True,90,0.0,0.0,0.0,0.0,0,0
+1639840,16609,J. Monaga,Manta FC,Deportivo Cuenca,Liga Pro Ecuador,2026-11-27T21:30:00,visitante,D,True,34,0.0,0.0,0.0,0.0,0,0
+1639840,59629,J. Jiménez,Manta FC,Deportivo Cuenca,Liga Pro Ecuador,2026-11-27T21:30:00,visitante,M,True,72,0.0,0.0,0.0,1.0,0,0
+1639840,203545,J. Nazareno,Manta FC,Deportivo Cuenca,Liga Pro Ecuador,2026-11-27T21:30:00,visitante,M,True,90,0.0,0.0,0.0,0.0,0,0
+1639840,313064,B. Ramírez,Manta FC,Deportivo Cuenca,Liga Pro Ecuador,2026-11-27T21:30:00,visitante,M,True,90,0.0,0.0,0.0,0.0,1,0
+1639840,16442,R. Burbano,Manta FC,Deportivo Cuenca,Liga Pro Ecuador,2026-11-27T21:30:00,visitante,M,True,60,0.0,0.0,0.0,0.0,0,0
+1639840,16275,Á. Ledesma,Manta FC,Deportivo Cuenca,Liga Pro Ecuador,2026-11-27T21:30:00,visitante,F,True,72,0.0,0.0,0.0,2.0,1,0
+1639840,81282,J. Alman,Manta FC,Deportivo Cuenca,Liga Pro Ecuador,2026-11-27T21:30:00,visitante,F,True,60,0.0,0.0,0.0,2.0,0,0
+1492475,10267,Samuel Xavier,Fluminense,Cruzeiro,Brasileirao,2026-11-27T23:00:00,local,D,True,90,0.0,0.0,0.0,0.0,1,1
+1492475,12705,Hulk,Fluminense,Cruzeiro,Brasileirao,2026-11-27T23:00:00,local,F,True,11,0.0,0.0,1.0,3.0,0,0
+1492475,502726,Riquelme,Fluminense,Cruzeiro,Brasileirao,2026-11-27T23:00:00,local,F,True,30,0.0,0.0,0.0,3.0,1,0
+1492475,70849,K. Serna,Fluminense,Cruzeiro,Brasileirao,2026-11-27T23:00:00,local,F,True,19,0.0,0.0,1.0,2.0,0,0
+1492475,10396,Nonato,Fluminense,Cruzeiro,Brasileirao,2026-11-27T23:00:00,local,M,True,30,0.0,0.0,0.0,1.0,0,0
+1492475,10311,PH Ganso,Fluminense,Cruzeiro,Brasileirao,2026-11-27T23:00:00,local,M,True,30,0.0,0.0,0.0,2.0,0,0
+1492475,10080,Fábio,Fluminense,Cruzeiro,Brasileirao,2026-11-27T23:00:00,local,G,True,90,0.0,0.0,0.0,0.0,0,0
+1492475,9874,Guga,Fluminense,Cruzeiro,Brasileirao,2026-11-27T23:00:00,local,D,True,90,0.0,0.0,0.0,1.0,0,0
+1492475,259,Thiago Silva,Fluminense,Cruzeiro,Brasileirao,2026-11-27T23:00:00,local,D,True,90,0.0,0.0,0.0,1.0,0,0
+1492475,10017,Ignacio,Fluminense,Cruzeiro,Brasileirao,2026-11-27T23:00:00,local,D,True,90,0.0,0.0,0.0,0.0,0,0
+1492475,10163,Renê,Fluminense,Cruzeiro,Brasileirao,2026-11-27T23:00:00,local,D,True,90,0.0,0.0,0.0,1.0,0,0
+1492475,266267,Hércules,Fluminense,Cruzeiro,Brasileirao,2026-11-27T23:00:00,local,M,True,60,0.0,0.0,0.0,2.0,0,0
+1492475,280245,Martinelli,Fluminense,Cruzeiro,Brasileirao,2026-11-27T23:00:00,local,M,True,79,0.0,0.0,1.0,1.0,0,0
+1492475,51603,A. Canobbio,Fluminense,Cruzeiro,Brasileirao,2026-11-27T23:00:00,local,M,True,60,0.0,0.0,1.0,1.0,0,0
+1492475,50763,L. Acosta,Fluminense,Cruzeiro,Brasileirao,2026-11-27T23:00:00,local,M,True,60,0.0,0.0,2.0,2.0,1,0
+1492475,51214,J. Savarino,Fluminense,Cruzeiro,Brasileirao,2026-11-27T23:00:00,local,M,True,71,0.0,0.0,0.0,1.0,0,0
+1492475,304048,R. Castillo,Fluminense,Cruzeiro,Brasileirao,2026-11-27T23:00:00,local,F,True,90,0.0,0.0,0.0,2.0,1,0
+1492475,9445,Bruno Rodrigues,Cruzeiro,Fluminense,Brasileirao,2026-11-27T23:00:00,visitante,M,True,65,0.0,1.0,0.0,0.0,0,0
+1492475,504950,Zé Lucas,Cruzeiro,Fluminense,Brasileirao,2026-11-27T23:00:00,visitante,M,True,71,0.0,0.0,0.0,0.0,0,0
+1492475,6268,L. Villalba,Cruzeiro,Fluminense,Brasileirao,2026-11-27T23:00:00,visitante,D,True,71,0.0,0.0,0.0,1.0,0,0
+1492475,25618,Matheus Pereira,Cruzeiro,Fluminense,Brasileirao,2026-11-27T23:00:00,visitante,M,True,90,0.0,0.0,0.0,3.0,0,0
+1492475,10494,Matheus Henrique,Cruzeiro,Fluminense,Brasileirao,2026-11-27T23:00:00,visitante,M,True,90,0.0,0.0,1.0,1.0,0,0
+1492475,10008,Kaio Jorge,Cruzeiro,Fluminense,Brasileirao,2026-11-27T23:00:00,visitante,F,True,90,1.0,0.0,2.0,2.0,0,0
+1492475,422150,Jonathan,Cruzeiro,Fluminense,Brasileirao,2026-11-27T23:00:00,visitante,D,True,72,0.0,0.0,0.0,0.0,0,1
+1492475,30408,Gerson,Cruzeiro,Fluminense,Brasileirao,2026-11-27T23:00:00,visitante,M,True,76,0.0,0.0,0.0,1.0,0,0
+1492475,2411,Fágner,Cruzeiro,Fluminense,Brasileirao,2026-11-27T23:00:00,visitante,D,True,45,0.0,0.0,0.0,0.0,0,0
+1492475,360306,Otávio Eleodoro Rezende Costa,Cruzeiro,Fluminense,Brasileirao,2026-11-27T23:00:00,visitante,G,True,90,0.0,0.0,0.0,0.0,1,0
+1492475,51572,M. Viña,Cruzeiro,Fluminense,Brasileirao,2026-11-27T23:00:00,visitante,D,True,19,0.0,0.0,0.0,0.0,0,0
+1492475,10102,Lucas Silva,Cruzeiro,Fluminense,Brasileirao,2026-11-27T23:00:00,visitante,M,True,19,0.0,0.0,0.0,0.0,0,0
+1492475,522246,Kauã Moraes,Cruzeiro,Fluminense,Brasileirao,2026-11-27T23:00:00,visitante,D,True,45,0.0,0.0,0.0,0.0,1,0
+1492475,606701,Felipe Morais,Cruzeiro,Fluminense,Brasileirao,2026-11-27T23:00:00,visitante,M,True,25,0.0,0.0,0.0,0.0,0,0
+1492475,10089,Fabrício Bruno,Cruzeiro,Fluminense,Brasileirao,2026-11-27T23:00:00,visitante,D,True,90,0.0,0.0,0.0,0.0,0,0
+1645551,678427,J. Guttierrez,Independiente Petrolero,Real Oruro,Primera Division Bolivia,2026-11-27T23:00:00,local,M,True,1,0.0,0.0,0.0,0.0,0,0
+1645551,2406,G. Álvarez,Independiente Petrolero,Real Oruro,Primera Division Bolivia,2026-11-27T23:00:00,local,F,True,10,0.0,0.0,1.0,1.0,0,0
+1645551,65841,D. Rojas,Independiente Petrolero,Real Oruro,Primera Division Bolivia,2026-11-27T23:00:00,local,M,True,45,0.0,0.0,0.0,1.0,0,0
+1645551,9792,Willie,Independiente Petrolero,Real Oruro,Primera Division Bolivia,2026-11-27T23:00:00,local,M,True,35,1.0,1.0,1.0,1.0,0,0
+1645551,65988,J. Gutiérrez,Independiente Petrolero,Real Oruro,Primera Division Bolivia,2026-11-27T23:00:00,local,G,True,90,0.0,0.0,0.0,0.0,0,0
+1645551,354130,Juan David Morales Ruiz,Independiente Petrolero,Real Oruro,Primera Division Bolivia,2026-11-27T23:00:00,local,D,True,90,0.0,0.0,0.0,0.0,0,0
+1645551,631785,Roni Santos,Independiente Petrolero,Real Oruro,Primera Division Bolivia,2026-11-27T23:00:00,local,D,True,90,0.0,0.0,0.0,0.0,0,0
+1645551,307048,L. Crescencio,Independiente Petrolero,Real Oruro,Primera Division Bolivia,2026-11-27T23:00:00,local,D,True,90,0.0,1.0,0.0,0.0,0,0
+1645551,452340,G. Mendoza,Independiente Petrolero,Real Oruro,Primera Division Bolivia,2026-11-27T23:00:00,local,D,True,90,0.0,0.0,0.0,0.0,0,0
+1645551,414461,L. Sanchez,Independiente Petrolero,Real Oruro,Primera Division Bolivia,2026-11-27T23:00:00,local,M,True,90,0.0,0.0,1.0,2.0,1,0
+1645551,349542,Cristian Jhamil Urdininea Zambrana,Independiente Petrolero,Real Oruro,Primera Division Bolivia,2026-11-27T23:00:00,local,M,True,45,0.0,0.0,0.0,0.0,0,0
+1645551,353018,Ferreirinha,Independiente Petrolero,Real Oruro,Primera Division Bolivia,2026-11-27T23:00:00,local,M,True,90,1.0,0.0,1.0,3.0,0,0
+1645551,65999,R. Cardozo,Independiente Petrolero,Real Oruro,Primera Division Bolivia,2026-11-27T23:00:00,local,M,True,45,0.0,0.0,1.0,3.0,0,0
+1645551,65847,A. Mercado,Independiente Petrolero,Real Oruro,Primera Division Bolivia,2026-11-27T23:00:00,local,M,True,89,1.0,0.0,1.0,2.0,0,0
+1645551,635810,Gean,Independiente Petrolero,Real Oruro,Primera Division Bolivia,2026-11-27T23:00:00,local,F,True,80,1.0,1.0,1.0,2.0,0,0
+1645551,672424,J. Ari Cruz,Real Oruro,Independiente Petrolero,Primera Division Bolivia,2026-11-27T23:00:00,visitante,D,True,14,0.0,0.0,0.0,0.0,0,0
+1645551,106353,F. Gatti,Real Oruro,Independiente Petrolero,Primera Division Bolivia,2026-11-27T23:00:00,visitante,M,True,20,0.0,0.0,0.0,1.0,0,0
+1645551,76815,D. Pinto,Real Oruro,Independiente Petrolero,Primera Division Bolivia,2026-11-27T23:00:00,visitante,F,True,31,0.0,0.0,0.0,0.0,0,0
+1645551,65877,E. Rivera,Real Oruro,Independiente Petrolero,Primera Division Bolivia,2026-11-27T23:00:00,visitante,M,True,14,0.0,0.0,0.0,0.0,0,0
+1645551,6444,H. Tifner,Real Oruro,Independiente Petrolero,Primera Division Bolivia,2026-11-27T23:00:00,visitante,M,True,20,0.0,0.0,0.0,0.0,0,0
+1645551,65956,A. Arancibia,Real Oruro,Independiente Petrolero,Primera Division Bolivia,2026-11-27T23:00:00,visitante,G,True,90,0.0,0.0,0.0,0.0,0,0
+1645551,575843,Y. Calle,Real Oruro,Independiente Petrolero,Primera Division Bolivia,2026-11-27T23:00:00,visitante,D,True,76,0.0,0.0,1.0,1.0,0,0
+1645551,58677,L. Corulo,Real Oruro,Independiente Petrolero,Primera Division Bolivia,2026-11-27T23:00:00,visitante,D,True,90,0.0,0.0,0.0,0.0,0,0
+1645551,307053,D. Castellón,Real Oruro,Independiente Petrolero,Primera Division Bolivia,2026-11-27T23:00:00,visitante,D,True,67,0.0,0.0,0.0,0.0,0,1
+1645551,334297,R. Méndez,Real Oruro,Independiente Petrolero,Primera Division Bolivia,2026-11-27T23:00:00,visitante,D,True,90,0.0,0.0,0.0,1.0,0,0
+1645551,653420,J. P. Gomez,Real Oruro,Independiente Petrolero,Primera Division Bolivia,2026-11-27T23:00:00,visitante,M,True,70,0.0,0.0,0.0,0.0,0,0
+1645551,517384,A. Rivera,Real Oruro,Independiente Petrolero,Primera Division Bolivia,2026-11-27T23:00:00,visitante,M,True,59,0.0,0.0,0.0,1.0,1,0
+1645551,75847,Adán Alexis Félix Bravo,Real Oruro,Independiente Petrolero,Primera Division Bolivia,2026-11-27T23:00:00,visitante,F,True,90,0.0,0.0,1.0,7.0,1,0
+1645551,605963,S. Garcia,Real Oruro,Independiente Petrolero,Primera Division Bolivia,2026-11-27T23:00:00,visitante,M,True,90,0.0,0.0,0.0,1.0,1,0
+1645551,63963,A. Quiñonez,Real Oruro,Independiente Petrolero,Primera Division Bolivia,2026-11-27T23:00:00,visitante,F,True,70,0.0,0.0,2.0,3.0,0,0
+1645551,65764,J. Montenegro,Real Oruro,Independiente Petrolero,Primera Division Bolivia,2026-11-27T23:00:00,visitante,M,True,76,0.0,0.0,1.0,1.0,0,0
+1651151,5977,E. Reynoso,Deportivo Cali,Bucaramanga,Liga Colombia,2026-11-27T23:35:00,local,M,True,30,0.0,0.0,0.0,1.0,0,0
+1651151,197543,R. Pájaro,Deportivo Cali,Bucaramanga,Liga Colombia,2026-11-27T23:35:00,local,D,True,6,0.0,0.0,0.0,0.0,0,0
+1651151,1706,C. Bacca,Deportivo Cali,Bucaramanga,Liga Colombia,2026-11-27T23:35:00,local,F,True,5,0.0,0.0,0.0,1.0,0,0
+1651151,13409,J. Dinenno,Deportivo Cali,Bucaramanga,Liga Colombia,2026-11-27T23:35:00,local,F,True,16,0.0,0.0,0.0,1.0,0,0
+1651151,2417,P. Gallese,Deportivo Cali,Bucaramanga,Liga Colombia,2026-11-27T23:35:00,local,G,True,90,0.0,0.0,0.0,0.0,0,0
+1651151,13429,F. Viáfara,Deportivo Cali,Bucaramanga,Liga Colombia,2026-11-27T23:35:00,local,D,True,85,0.0,0.0,0.0,0.0,0,0
+1651151,200150,J. Caldera,Deportivo Cali,Bucaramanga,Liga Colombia,2026-11-27T23:35:00,local,D,True,90,0.0,0.0,0.0,0.0,0,0
+1651151,323586,Fernando Antonio Álvarez Amador,Deportivo Cali,Bucaramanga,Liga Colombia,2026-11-27T23:35:00,local,D,True,90,0.0,0.0,0.0,0.0,0,0
+1651151,13676,E. Velasco,Deportivo Cali,Bucaramanga,Liga Colombia,2026-11-27T23:35:00,local,D,True,90,0.0,0.0,0.0,0.0,0,0
+1651151,13436,D. Giraldo,Deportivo Cali,Bucaramanga,Liga Colombia,2026-11-27T23:35:00,local,M,True,84,0.0,0.0,0.0,0.0,1,0
+1651151,59546,L. Chaverra,Deportivo Cali,Bucaramanga,Liga Colombia,2026-11-27T23:35:00,local,M,True,90,1.0,0.0,1.0,5.0,1,0
+1651151,383800,J. Martínez,Deportivo Cali,Bucaramanga,Liga Colombia,2026-11-27T23:35:00,local,M,True,74,0.0,1.0,0.0,0.0,0,0
+1651151,35589,N. Benedetti,Deportivo Cali,Bucaramanga,Liga Colombia,2026-11-27T23:35:00,local,M,True,60,0.0,0.0,0.0,0.0,1,0
+1651151,197542,A. Castillo Manyoma,Deportivo Cali,Bucaramanga,Liga Colombia,2026-11-27T23:35:00,local,M,True,90,0.0,0.0,1.0,2.0,0,0
+1651151,13530,S. Rodríguez,Deportivo Cali,Bucaramanga,Liga Colombia,2026-11-27T23:35:00,local,F,True,90,0.0,0.0,1.0,2.0,1,0
+1651151,59463,A. Zárate,Bucaramanga,Deportivo Cali,Liga Colombia,2026-11-27T23:35:00,visitante,F,True,16,0.0,0.0,0.0,0.0,0,0
+1651151,13725,F. Salazar,Bucaramanga,Deportivo Cali,Liga Colombia,2026-11-27T23:35:00,visitante,F,True,66,0.0,0.0,0.0,1.0,0,0
+1651151,538336,A. Murrilo,Bucaramanga,Deportivo Cali,Liga Colombia,2026-11-27T23:35:00,visitante,F,True,25,0.0,0.0,0.0,0.0,0,0
+1651151,13281,B. Caicedo,Bucaramanga,Deportivo Cali,Liga Colombia,2026-11-27T23:35:00,visitante,F,True,45,0.0,0.0,0.0,3.0,1,0
+1651151,13355,O. Albornoz,Bucaramanga,Deportivo Cali,Liga Colombia,2026-11-27T23:35:00,visitante,D,True,16,0.0,0.0,0.0,1.0,0,0
+1651151,51822,C. Fiermarín,Bucaramanga,Deportivo Cali,Liga Colombia,2026-11-27T23:35:00,visitante,G,True,90,0.0,0.0,0.0,0.0,0,0
+1651151,59475,C. Romaña,Bucaramanga,Deportivo Cali,Liga Colombia,2026-11-27T23:35:00,visitante,D,True,90,0.0,0.0,0.0,1.0,0,0
+1651151,59887,A. Gutiérrez,Bucaramanga,Deportivo Cali,Liga Colombia,2026-11-27T23:35:00,visitante,D,True,90,0.0,0.0,0.0,0.0,0,0
+1651151,13439,J. Ortiz,Bucaramanga,Deportivo Cali,Liga Colombia,2026-11-27T23:35:00,visitante,D,True,90,0.0,1.0,0.0,0.0,1,0
+1651151,26921,F. Castro,Bucaramanga,Deportivo Cali,Liga Colombia,2026-11-27T23:35:00,visitante,M,True,90,0.0,0.0,1.0,2.0,0,0
+1651151,13294,F. Charrupí,Bucaramanga,Deportivo Cali,Liga Colombia,2026-11-27T23:35:00,visitante,M,True,45,0.0,0.0,1.0,1.0,1,0
+1651151,52584,L. Flores,Bucaramanga,Deportivo Cali,Liga Colombia,2026-11-27T23:35:00,visitante,M,True,74,0.0,0.0,0.0,1.0,0,0
+1651151,13583,F. Hinestroza,Bucaramanga,Deportivo Cali,Liga Colombia,2026-11-27T23:35:00,visitante,D,True,65,0.0,0.0,0.0,0.0,0,0
+1651151,13589,F. Sambueza,Bucaramanga,Deportivo Cali,Liga Colombia,2026-11-27T23:35:00,visitante,F,True,24,0.0,0.0,1.0,3.0,0,0
+1651151,6695,L. Pons,Bucaramanga,Deportivo Cali,Liga Colombia,2026-11-27T23:35:00,visitante,F,True,74,1.0,0.0,2.0,3.0,1,0
+1651151,207224,E. Batalla,Bucaramanga,Deportivo Cali,Liga Colombia,2026-11-27T23:35:00,visitante,F,True,90,0.0,0.0,2.0,2.0,0,0
+1645550,406171,M. Salazar,ABB,Real Tomayapo,Primera Division Bolivia,2026-11-28T00:00:00,local,,True,16,0.0,0.0,0.0,0.0,0,0
+1645550,354228,B. Espinoza,ABB,Real Tomayapo,Primera Division Bolivia,2026-11-28T00:00:00,local,,True,24,0.0,0.0,2.0,3.0,0,0
+1645550,329004,J. Briceño,ABB,Real Tomayapo,Primera Division Bolivia,2026-11-28T00:00:00,local,,True,8,0.0,0.0,1.0,1.0,0,0
+1645550,65947,F. Abastoflor,ABB,Real Tomayapo,Primera Division Bolivia,2026-11-28T00:00:00,local,,True,22,0.0,0.0,0.0,1.0,0,0
+1645550,549677,A. Camacho,ABB,Real Tomayapo,Primera Division Bolivia,2026-11-28T00:00:00,local,,True,8,0.0,0.0,0.0,1.0,0,0
+1645550,65739,J. Cuellar,ABB,Real Tomayapo,Primera Division Bolivia,2026-11-28T00:00:00,local,,True,90,0.0,0.0,0.0,0.0,0,0
+1645550,307040,D. Valda,ABB,Real Tomayapo,Primera Division Bolivia,2026-11-28T00:00:00,local,,True,90,0.0,0.0,0.0,0.0,0,0
+1645550,568991,J. Riascos,ABB,Real Tomayapo,Primera Division Bolivia,2026-11-28T00:00:00,local,,True,90,0.0,0.0,0.0,1.0,0,0
+1645550,65776,S. Reyes,ABB,Real Tomayapo,Primera Division Bolivia,2026-11-28T00:00:00,local,,True,90,0.0,0.0,0.0,0.0,0,0
+1645550,475699,Andrés Guillermo,ABB,Real Tomayapo,Primera Division Bolivia,2026-11-28T00:00:00,local,,True,90,0.0,0.0,0.0,0.0,1,0
+1645550,417287,E. Paniagua,ABB,Real Tomayapo,Primera Division Bolivia,2026-11-28T00:00:00,local,,True,66,0.0,0.0,0.0,1.0,0,0
+1645550,65602,A. Bejarano,ABB,Real Tomayapo,Primera Division Bolivia,2026-11-28T00:00:00,local,,True,90,0.0,0.0,0.0,1.0,1,0
+1645550,311444,P. Vaca,ABB,Real Tomayapo,Primera Division Bolivia,2026-11-28T00:00:00,local,,True,74,0.0,0.0,2.0,2.0,0,0
+1645550,76699,L. Figueroa,ABB,Real Tomayapo,Primera Division Bolivia,2026-11-28T00:00:00,local,,True,82,1.0,0.0,1.0,5.0,0,0
+1645550,645113,Felipe Fajardo Juan,ABB,Real Tomayapo,Primera Division Bolivia,2026-11-28T00:00:00,local,,True,82,0.0,1.0,1.0,6.0,0,0
+1645550,406305,G. Rea,ABB,Real Tomayapo,Primera Division Bolivia,2026-11-28T00:00:00,local,,True,68,0.0,0.0,0.0,0.0,0,0
+1645550,354713,L. Montenegro,Real Tomayapo,ABB,Primera Division Bolivia,2026-11-28T00:00:00,visitante,,True,22,0.0,0.0,0.0,1.0,0,0
+1645550,65784,V. Melgar,Real Tomayapo,ABB,Primera Division Bolivia,2026-11-28T00:00:00,visitante,,True,22,0.0,0.0,0.0,0.0,0,0
+1645550,354131,R. Eguez,Real Tomayapo,ABB,Primera Division Bolivia,2026-11-28T00:00:00,visitante,,True,28,0.0,0.0,1.0,2.0,0,0
+1645550,65738,L. Cárdenas,Real Tomayapo,ABB,Primera Division Bolivia,2026-11-28T00:00:00,visitante,,True,90,0.0,0.0,0.0,0.0,0,0
+1645550,196031,Robson,Real Tomayapo,ABB,Primera Division Bolivia,2026-11-28T00:00:00,visitante,,True,90,0.0,0.0,0.0,0.0,1,0
+1645550,307058,D. Robles,Real Tomayapo,ABB,Primera Division Bolivia,2026-11-28T00:00:00,visitante,,True,90,0.0,0.0,0.0,0.0,0,0
+1645550,406166,R. Suárez,Real Tomayapo,ABB,Primera Division Bolivia,2026-11-28T00:00:00,visitante,,True,90,0.0,0.0,0.0,0.0,1,0
+1645550,379093,J. Guerra,Real Tomayapo,ABB,Primera Division Bolivia,2026-11-28T00:00:00,visitante,,True,62,0.0,0.0,0.0,2.0,1,0
+1645550,65782,J. Mamani,Real Tomayapo,ABB,Primera Division Bolivia,2026-11-28T00:00:00,visitante,,True,90,0.0,0.0,1.0,3.0,0,0
+1645550,66002,D. Wayar,Real Tomayapo,ABB,Primera Division Bolivia,2026-11-28T00:00:00,visitante,,True,68,0.0,0.0,1.0,2.0,0,0
+1645550,414365,V. Gálvez,Real Tomayapo,ABB,Primera Division Bolivia,2026-11-28T00:00:00,visitante,,True,86,0.0,0.0,1.0,1.0,1,0
+1645550,352526,D. Ramallo,Real Tomayapo,ABB,Primera Division Bolivia,2026-11-28T00:00:00,visitante,,True,68,0.0,0.0,0.0,0.0,0,0
+1645550,646668,Ruan Costa,Real Tomayapo,ABB,Primera Division Bolivia,2026-11-28T00:00:00,visitante,,True,90,0.0,0.0,2.0,4.0,0,0
+1645550,5533,F. Nouet,Real Tomayapo,ABB,Primera Division Bolivia,2026-11-28T00:00:00,visitante,,True,62,0.0,0.0,1.0,2.0,0,0
+1645550,492543,J. Velasquez,Real Tomayapo,ABB,Primera Division Bolivia,2026-11-28T00:00:00,visitante,,True,4,0.0,0.0,0.0,0.0,0,0
+1649500,201909,G. Tapia,Columbus Crew,Inter Miami,MLS,2026-11-28T01:00:00,local,F,True,88,0.0,0.0,1.0,3.0,1,0
+1649500,78564,M. Farsi,Columbus Crew,Inter Miami,MLS,2026-11-28T01:00:00,local,D,True,88,0.0,0.0,0.0,2.0,0,0
+1649500,22139,S. Moreira,Columbus Crew,Inter Miami,MLS,2026-11-28T01:00:00,local,D,True,90,0.0,0.0,0.0,0.0,0,0
+1649500,357230,S. Zawadzki,Columbus Crew,Inter Miami,MLS,2026-11-28T01:00:00,local,D,True,90,0.0,0.0,0.0,0.0,1,0
+1649500,15659,M. Amundsen,Columbus Crew,Inter Miami,MLS,2026-11-28T01:00:00,local,D,True,90,0.0,0.0,0.0,0.0,0,0
+1649500,129169,A. Zaroury,Columbus Crew,Inter Miami,MLS,2026-11-28T01:00:00,local,M,True,90,0.0,1.0,0.0,3.0,0,0
+1649500,407425,T. Habroune,Columbus Crew,Inter Miami,MLS,2026-11-28T01:00:00,local,M,True,90,0.0,0.0,0.0,0.0,0,0
+1649500,84101,D. Chambost,Columbus Crew,Inter Miami,MLS,2026-11-28T01:00:00,local,M,True,88,0.0,0.0,0.0,2.0,0,0
+1649500,51581,S. Rodríguez,Columbus Crew,Inter Miami,MLS,2026-11-28T01:00:00,local,M,True,90,1.0,0.0,1.0,4.0,1,0
+1649500,47440,Brais Méndez,Columbus Crew,Inter Miami,MLS,2026-11-28T01:00:00,local,F,True,90,0.0,0.0,3.0,4.0,0,0
+1649500,102685,P. Schulte,Columbus Crew,Inter Miami,MLS,2026-11-28T01:00:00,local,G,True,90,0.0,0.0,0.0,0.0,0,0
+1649500,18765,André Gomes,Columbus Crew,Inter Miami,MLS,2026-11-28T01:00:00,local,M,True,2,0.0,0.0,0.0,0.0,0,0
+1649500,6602,M. Herrera,Columbus Crew,Inter Miami,MLS,2026-11-28T01:00:00,local,D,True,2,0.0,0.0,0.0,0.0,0,0
+1649500,2460,Josef Martínez,Columbus Crew,Inter Miami,MLS,2026-11-28T01:00:00,local,F,True,2,0.0,0.0,0.0,0.0,0,0
+1649500,414357,Riquelme Fillipi,Inter Miami,Columbus Crew,MLS,2026-11-28T01:00:00,visitante,F,True,74,0.0,0.0,0.0,0.0,0,0
+1649500,216493,I. Fray,Inter Miami,Columbus Crew,MLS,2026-11-28T01:00:00,visitante,D,True,88,0.0,0.0,0.0,0.0,0,0
+1649500,747,Casemiro,Inter Miami,Columbus Crew,MLS,2026-11-28T01:00:00,visitante,D,True,90,0.0,0.0,0.0,0.0,0,0
+1649500,305799,Micael,Inter Miami,Columbus Crew,MLS,2026-11-28T01:00:00,visitante,D,True,90,0.0,0.0,0.0,0.0,0,0
+1649500,663850,F. Caicedo,Inter Miami,Columbus Crew,MLS,2026-11-28T01:00:00,visitante,D,True,66,0.0,0.0,1.0,1.0,1,0
+1649500,144303,T. Segovia,Inter Miami,Columbus Crew,MLS,2026-11-28T01:00:00,visitante,M,True,90,0.0,0.0,0.0,2.0,0,0
+1649500,2472,R. De Paul,Inter Miami,Columbus Crew,MLS,2026-11-28T01:00:00,visitante,M,True,90,0.0,0.0,0.0,1.0,0,0
+1649500,305832,M. Galarza,Inter Miami,Columbus Crew,MLS,2026-11-28T01:00:00,visitante,M,True,90,0.0,0.0,0.0,0.0,1,0
+1649500,154,L. Messi,Inter Miami,Columbus Crew,MLS,2026-11-28T01:00:00,visitante,F,True,90,0.0,0.0,0.0,2.0,0,0
+1649500,6485,G. Berterame,Inter Miami,Columbus Crew,MLS,2026-11-28T01:00:00,visitante,F,True,90,0.0,0.0,1.0,3.0,0,0
+1649500,51148,D. St. Clair,Inter Miami,Columbus Crew,MLS,2026-11-28T01:00:00,visitante,G,True,90,0.0,0.0,0.0,0.0,0,0
+1649500,6401,F. Mura,Inter Miami,Columbus Crew,MLS,2026-11-28T01:00:00,visitante,D,True,24,0.0,0.0,0.0,0.0,0,0
+1649500,542272,A. Shaw,Inter Miami,Columbus Crew,MLS,2026-11-28T01:00:00,visitante,M,True,2,0.0,0.0,0.0,0.0,0,0
+1649500,157,L. Suárez,Inter Miami,Columbus Crew,MLS,2026-11-28T01:00:00,visitante,F,True,16,0.0,0.0,0.0,0.0,0,0
+1651152,356058,Sebastián Valencia Isaza,Millonarios,America de Cali,Liga Colombia,2026-11-28T01:40:00,local,D,True,20,0.0,0.0,0.0,1.0,1,0
+1651152,196842,Leonai,Millonarios,America de Cali,Liga Colombia,2026-11-28T01:40:00,local,M,True,20,0.0,0.0,0.0,0.0,0,0
+1651152,51164,D. Quintero,Millonarios,America de Cali,Liga Colombia,2026-11-28T01:40:00,local,M,True,20,0.0,0.0,0.0,0.0,1,0
+1651152,303134,J. Angulo,Millonarios,America de Cali,Liga Colombia,2026-11-28T01:40:00,local,F,True,5,0.0,0.0,0.0,0.0,0,0
+1651152,463943,S. del Castillo,Millonarios,America de Cali,Liga Colombia,2026-11-28T01:40:00,local,M,True,6,0.0,0.0,0.0,1.0,0,0
+1651152,16408,J. Burrai,Millonarios,America de Cali,Liga Colombia,2026-11-28T01:40:00,local,G,True,90,0.0,0.0,0.0,0.0,0,0
+1651152,353428,J. Guerrero,Millonarios,America de Cali,Liga Colombia,2026-11-28T01:40:00,local,D,True,90,0.0,0.0,0.0,1.0,1,0
+1651152,35654,S. Barreiro,Millonarios,America de Cali,Liga Colombia,2026-11-28T01:40:00,local,D,True,90,0.0,0.0,1.0,3.0,0,0
+1651152,70753,J. Arias,Millonarios,America de Cali,Liga Colombia,2026-11-28T01:40:00,local,D,True,90,0.0,0.0,0.0,0.0,1,0
+1651152,13362,D. Banguero,Millonarios,America de Cali,Liga Colombia,2026-11-28T01:40:00,local,D,True,70,0.0,0.0,0.0,1.0,0,0
+1651152,13435,A. Estupiñán,Millonarios,America de Cali,Liga Colombia,2026-11-28T01:40:00,local,M,True,90,0.0,0.0,0.0,1.0,0,0
+1651152,59660,M. García,Millonarios,America de Cali,Liga Colombia,2026-11-28T01:40:00,local,M,True,70,0.0,0.0,0.0,0.0,0,0
+1651152,11805,R. Ureña,Millonarios,America de Cali,Liga Colombia,2026-11-28T01:40:00,local,M,True,84,0.0,0.0,0.0,1.0,0,0
+1651152,460818,F. Chaverra,Millonarios,America de Cali,Liga Colombia,2026-11-28T01:40:00,local,M,True,70,0.0,0.0,0.0,2.0,0,0
+1651152,13525,L. Castro,Millonarios,America de Cali,Liga Colombia,2026-11-28T01:40:00,local,F,True,85,0.0,0.0,0.0,1.0,1,0
+1651152,35637,R. Contreras,Millonarios,America de Cali,Liga Colombia,2026-11-28T01:40:00,local,F,True,45,0.0,0.0,0.0,1.0,0,1
+1651152,9942,Jean,America de Cali,Millonarios,Liga Colombia,2026-11-28T01:40:00,visitante,G,True,90,0.0,0.0,0.0,0.0,1,0
+1651152,59863,Y. Quintero,America de Cali,Millonarios,Liga Colombia,2026-11-28T01:40:00,visitante,D,True,101,0.0,0.0,0.0,0.0,0,1
+1651152,81631,C. Tovar,America de Cali,Millonarios,Liga Colombia,2026-11-28T01:40:00,visitante,D,True,90,0.0,0.0,0.0,0.0,0,0
+1651152,13392,D. Rosero,America de Cali,Millonarios,Liga Colombia,2026-11-28T01:40:00,visitante,D,True,49,0.0,0.0,0.0,0.0,0,1
+1651152,13634,O. Bertel,America de Cali,Millonarios,Liga Colombia,2026-11-28T01:40:00,visitante,D,True,19,0.0,0.0,0.0,0.0,0,0
+1651152,434034,J. Escobar,America de Cali,Millonarios,Liga Colombia,2026-11-28T01:40:00,visitante,M,True,90,0.0,0.0,0.0,0.0,1,0
+1651152,303136,J. Lucumí,America de Cali,Millonarios,Liga Colombia,2026-11-28T01:40:00,visitante,F,True,19,0.0,0.0,0.0,0.0,0,0
+1651152,59849,M. Mina,America de Cali,Millonarios,Liga Colombia,2026-11-28T01:40:00,visitante,D,True,71,0.0,0.0,0.0,0.0,0,0
+1651152,538255,T. Palacios,America de Cali,Millonarios,Liga Colombia,2026-11-28T01:40:00,visitante,F,True,19,0.0,0.0,0.0,1.0,0,0
+1651152,13177,M. Torres,America de Cali,Millonarios,Liga Colombia,2026-11-28T01:40:00,visitante,D,True,39,0.0,0.0,0.0,0.0,1,0
+1651152,13363,R. Carrascal,America de Cali,Millonarios,Liga Colombia,2026-11-28T01:40:00,visitante,M,True,90,0.0,0.0,1.0,1.0,1,0
+1651152,35531,L. Quiñones,America de Cali,Millonarios,Liga Colombia,2026-11-28T01:40:00,visitante,M,True,90,0.0,0.0,0.0,1.0,0,0
+1651152,13491,Y. Guzmán,America de Cali,Millonarios,Liga Colombia,2026-11-28T01:40:00,visitante,M,True,71,0.0,0.0,0.0,0.0,0,0
+1651152,52552,E. Tortolero,America de Cali,Millonarios,Liga Colombia,2026-11-28T01:40:00,visitante,M,True,51,0.0,0.0,2.0,2.0,1,0
+1651152,297577,T. Ángel,America de Cali,Millonarios,Liga Colombia,2026-11-28T01:40:00,visitante,F,True,71,0.0,0.0,1.0,1.0,0,0
+1651121,36868,S. Spierings,Real Salt Lake,Vancouver Whitecaps,MLS,2026-11-28T03:00:00,local,M,True,78,0.0,0.0,0.0,0.0,0,0
+1651121,260946,N. Caliskan,Real Salt Lake,Vancouver Whitecaps,MLS,2026-11-28T03:00:00,local,M,True,90,0.0,0.0,0.0,0.0,0,0
+1651121,327738,L. De Fougerolles,Real Salt Lake,Vancouver Whitecaps,MLS,2026-11-28T03:00:00,local,D,True,90,0.0,0.0,0.0,1.0,0,0
+1651121,23643,M. Guilavogui,Real Salt Lake,Vancouver Whitecaps,MLS,2026-11-28T03:00:00,local,F,True,90,0.0,0.0,0.0,0.0,1,0
+1651121,265865,K. Henry,Real Salt Lake,Vancouver Whitecaps,MLS,2026-11-28T03:00:00,local,D,True,90,0.0,0.0,0.0,3.0,0,0
+1651121,15698,S. Lobzhanidze,Real Salt Lake,Vancouver Whitecaps,MLS,2026-11-28T03:00:00,local,F,True,88,0.0,0.0,0.0,2.0,0,0
+1651121,271983,D. Marczuk,Real Salt Lake,Vancouver Whitecaps,MLS,2026-11-28T03:00:00,local,M,True,90,0.0,0.0,0.0,0.0,0,0
+1651121,351575,P. Quinton,Real Salt Lake,Vancouver Whitecaps,MLS,2026-11-28T03:00:00,local,D,True,90,0.0,0.0,0.0,0.0,1,0
+1651121,162891,J. Sanabria,Real Salt Lake,Vancouver Whitecaps,MLS,2026-11-28T03:00:00,local,M,True,90,0.0,0.0,0.0,0.0,1,0
+1651121,610405,S. Solans,Real Salt Lake,Vancouver Whitecaps,MLS,2026-11-28T03:00:00,local,F,True,90,0.0,0.0,1.0,3.0,0,0
+1651121,30443,Rafael Cabral,Real Salt Lake,Vancouver Whitecaps,MLS,2026-11-28T03:00:00,local,G,True,90,0.0,0.0,0.0,0.0,0,0
+1651121,467946,A. Hezarkhani,Real Salt Lake,Vancouver Whitecaps,MLS,2026-11-28T03:00:00,local,F,True,12,0.0,0.0,0.0,0.0,0,0
+1651121,518114,Lineker Rodrigues,Real Salt Lake,Vancouver Whitecaps,MLS,2026-11-28T03:00:00,local,F,True,2,0.0,0.0,0.0,0.0,0,0
+1651121,15783,E. Sabbi,Vancouver Whitecaps,Real Salt Lake,MLS,2026-11-28T03:00:00,visitante,F,True,90,1.0,0.0,1.0,2.0,0,0
+1651121,51027,T. Blackmon,Vancouver Whitecaps,Real Salt Lake,MLS,2026-11-28T03:00:00,visitante,D,True,90,0.0,0.0,0.0,1.0,0,0
+1651121,426630,Bruno Steven Caicedo Quiñonez,Vancouver Whitecaps,Real Salt Lake,MLS,2026-11-28T03:00:00,visitante,M,True,87,0.0,1.0,2.0,3.0,1,0
+1651121,6236,A. Cubas,Vancouver Whitecaps,Real Salt Lake,MLS,2026-11-28T03:00:00,visitante,M,True,90,0.0,0.0,0.0,1.0,1,0
+1651121,388754,A. Cvetković,Vancouver Whitecaps,Real Salt Lake,MLS,2026-11-28T03:00:00,visitante,M,True,72,0.0,0.0,1.0,1.0,0,0
+1651121,44844,R. Gauld,Vancouver Whitecaps,Real Salt Lake,MLS,2026-11-28T03:00:00,visitante,M,True,90,0.0,0.0,0.0,2.0,0,0
+1651121,363155,T. Johnson,Vancouver Whitecaps,Real Salt Lake,MLS,2026-11-28T03:00:00,visitante,D,True,90,0.0,0.0,0.0,0.0,0,0
+1651121,522,T. Müller,Vancouver Whitecaps,Real Salt Lake,MLS,2026-11-28T03:00:00,visitante,M,True,72,0.0,0.0,0.0,1.0,0,0
+1651121,369284,É. Ocampo,Vancouver Whitecaps,Real Salt Lake,MLS,2026-11-28T03:00:00,visitante,D,True,89,0.0,0.0,0.0,1.0,0,0
+1651121,203436,R. Priso,Vancouver Whitecaps,Real Salt Lake,MLS,2026-11-28T03:00:00,visitante,D,True,87,0.0,0.0,0.0,0.0,0,0
+1651121,33385,Y. Takaoka,Vancouver Whitecaps,Real Salt Lake,MLS,2026-11-28T03:00:00,visitante,G,True,90,0.0,0.0,0.0,0.0,0,0
+1651121,407583,J. Badwal,Vancouver Whitecaps,Real Salt Lake,MLS,2026-11-28T03:00:00,visitante,M,True,18,0.0,0.0,0.0,0.0,0,0
+1651121,174783,Y. Diaby,Vancouver Whitecaps,Real Salt Lake,MLS,2026-11-28T03:00:00,visitante,F,True,18,0.0,0.0,1.0,1.0,1,0
+1651121,51569,M. Laborda,Vancouver Whitecaps,Real Salt Lake,MLS,2026-11-28T03:00:00,visitante,D,True,3,0.0,0.0,0.0,0.0,0,0
+1651121,20534,C. Sabaly,Vancouver Whitecaps,Real Salt Lake,MLS,2026-11-28T03:00:00,visitante,F,True,3,0.0,0.0,0.0,0.0,0,0
+1651121,45938,R. Veselinović,Vancouver Whitecaps,Real Salt Lake,MLS,2026-11-28T03:00:00,visitante,D,True,1,0.0,0.0,0.0,0.0,0,0
