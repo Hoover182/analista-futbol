@@ -1895,6 +1895,12 @@ def _parsear_jugadores_fixture(response, fixture_id, liga, fecha, home_id, home_
             shots = stats.get("shots", {}) or {}
             goals = stats.get("goals", {}) or {}
             cards = stats.get("cards", {}) or {}
+            passes = stats.get("passes", {}) or {}
+            tackles = stats.get("tackles", {}) or {}
+            duels = stats.get("duels", {}) or {}
+            dribbles = stats.get("dribbles", {}) or {}
+            fouls = stats.get("fouls", {}) or {}
+            penalty = stats.get("penalty", {}) or {}
             filas.append({
                 "fixture_id":         fixture_id,
                 "player_id":          info.get("id"),
@@ -1913,6 +1919,32 @@ def _parsear_jugadores_fixture(response, fixture_id, liga, fecha, home_id, home_
                 "tiros_total":        shots.get("total"),
                 "tarjetas_amarillas": cards.get("yellow"),
                 "tarjetas_rojas":     cards.get("red"),
+                # 28/11/2026: el resto de lo que ya trae la misma respuesta
+                # (sin pedidos extra), para mercados de jugador futuros
+                # (faltas, tarjetas, pases, arqueros). Las filas viejas
+                # quedan con estas columnas vacias.
+                "rating":             games.get("rating"),
+                "capitan":            bool(games.get("captain")),
+                "fuera_de_juego":     stats.get("offsides"),
+                "pases_total":        passes.get("total"),
+                "pases_clave":        passes.get("key"),
+                "pases_precision":    passes.get("accuracy"),
+                "entradas":           tackles.get("total"),
+                "bloqueos":           tackles.get("blocks"),
+                "intercepciones":     tackles.get("interceptions"),
+                "duelos_total":       duels.get("total"),
+                "duelos_ganados":     duels.get("won"),
+                "regates_intentos":   dribbles.get("attempts"),
+                "regates_exitosos":   dribbles.get("success"),
+                "faltas_cometidas":   fouls.get("committed"),
+                "faltas_recibidas":   fouls.get("drawn"),
+                "atajadas":           goals.get("saves"),
+                "goles_recibidos":    goals.get("conceded"),
+                "penales_marcados":   penalty.get("scored"),
+                "penales_fallados":   penalty.get("missed"),
+                "penales_atajados":   penalty.get("saved"),
+                "penales_provocados": penalty.get("won"),
+                "penales_cometidos":  penalty.get("commited"),
             })
     return filas
 

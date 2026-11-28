@@ -120,6 +120,9 @@ def _guardar_sin_dato(sin_dato):
 
 def main():
     parser = argparse.ArgumentParser()
+    parser.add_argument("--resolver-ids", action="store_true",
+                        help="pedir a la API (fixtures?ids=, 20 por pedido) los team_id de los partidos sin id "
+                             "en el cache o anotados como ids_no_coinciden, y pedir sus jugadores")
     parser.add_argument("--limite", type=int, default=None,
                         help="Maximo de pedidos esta corrida (para pruebas chicas). Sin este flag, corre hasta agotar el objetivo o el presupuesto del dia.")
     parser.add_argument("--dry-run", action="store_true",
@@ -185,12 +188,38 @@ def main():
     terminados["anotado"] = terminados["fixture_id"].astype(int).astype(str).isin(sin_dato.keys())
     terminados["con_ids"] = (terminados["equipo_local"].map(cache_ids).notna()
                              & terminados["equipo_visitante"].map(cache_ids).notna())
-    objetivo = terminados[~terminados["anotado"] & terminados["con_ids"]]
-    objetivo = objetivo.sort_values("fecha_dt", ascending=False)
+    # 28/11/2026: los team_id se pueden sacar del propio partido en la API
+    # (fixtures?ids=, hasta 20 por pedido) en vez de depender del cache por
+    # nombre. Cubre los "sin team_id en cache" y los "ids_no_coinciden".
+    terminados["ids_mal"] = terminados["fixture_id"].astype(int).astype(str).map(
+        lambda k: (sin_dato.get(k) or {}).get("motivo") == "ids_no_coinciden")
+    a_resolver = terminados[(~terminados["anotado"] & ~terminados["con_ids"]) | terminados["ids_mal"]]
+    a_resolver = a_resolver[a_resolver["liga"].isin(ligas_con_datos)
+                            | (a_resolver["liga"].map(lambda lg: vacios_por_liga.get(lg, 0)) < VACIOS_PARA_DESCARTAR_LIGA)]
+    ids_fixture = {}
+    pedidos_ids = 0
+    if args.resolver_ids and not args.dry_run and len(a_resolver):
+        lista = [int(x) for x in a_resolver["fixture_id"]]
+        for i in range(0, len(lista), 20):
+            lote = lista[i:i + 20]
+            data = api_get("fixtures", params={"ids": "-".join(str(x) for x in lote)})
+            pedidos_ids += 1
+            for f in data.get("response", []) or []:
+                t = f.get("teams", {})
+                ids_fixture[int(f["fixture"]["id"])] = ((t.get("home") or {}).get("id"), (t.get("away") or {}).get("id"))
+            time.sleep(SLEEP_ENTRE_CALLS)
+        print(f"  --resolver-ids: {len(ids_fixture)} de {len(lista)} partidos con team_id desde la API ({pedidos_ids} pedidos)")
+    terminados["con_ids_api"] = terminados["fixture_id"].astype(int).isin(ids_fixture.keys())
+    objetivo = terminados[(~terminados["anotado"] & terminados["con_ids"]) | terminados["con_ids_api"]]
+    # Primero las ligas que ya tienen datos (donde la API si cubre jugadores),
+    # despues el resto; dentro de cada grupo, lo mas reciente primero.
+    objetivo = objetivo.assign(_prio=~objetivo["liga"].isin(ligas_con_datos)).sort_values(
+        ["_prio", "fecha_dt"], ascending=[True, False])
 
     print(f"Terminados desde {FECHA_MIN} sin jugadores_partidos.csv: {len(terminados)}")
     print(f"  ya anotados sin dato: {int(terminados['anotado'].sum())}")
     print(f"  sin team_id en cache (no se piden): {int((~terminados['anotado'] & ~terminados['con_ids']).sum())}")
+    print(f"  candidatos a resolver team_id desde la API: {len(a_resolver)} (--resolver-ids)")
     print(f"  objetivo a pedir: {len(objetivo)} en {objetivo['liga'].nunique()} ligas")
 
     if args.dry_run:
@@ -239,8 +268,7 @@ def main():
             break
 
         fid = int(row["fixture_id"])
-        home_id = cache_ids.get(row["equipo_local"])
-        away_id = cache_ids.get(row["equipo_visitante"])
+        home_id, away_id = ids_fixture.get(fid) or (cache_ids.get(row["equipo_local"]), cache_ids.get(row["equipo_visitante"]))
 
         data = api_get("fixtures/players", params={"fixture": fid})
         pedidos += 1
@@ -298,7 +326,7 @@ def main():
 
     print()
     print("=== RESUMEN ===")
-    print(f"Pedidos esta corrida: {pedidos}")
+    print(f"Pedidos esta corrida: {pedidos} de jugadores + {pedidos_ids} para resolver team_id")
     print(f"  Partidos con datos: {con_datos}")
     print(f"  Sin respuesta (fixture sin cobertura en la API): {sin_respuesta}")
     print(f"  Respuesta con ids que no coinciden con el cache: {ids_no_coinciden}")
