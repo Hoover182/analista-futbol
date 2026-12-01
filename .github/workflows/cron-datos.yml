@@ -1,0 +1,49 @@
+# Descarga diaria de datos, en reemplazo del Cron Job de Render (01/12/2026).
+# Necesita un solo secreto: APIFOOTBALL_KEY. El push usa el GITHUB_TOKEN de la
+# corrida (no vence, no hay que renovarlo a mano).
+# No corre el analisis de IA (xAI): esta en pausa.
+name: Cron de datos
+
+on:
+  schedule:
+    - cron: "7 10 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cron-datos
+  cancel-in-progress: false
+
+jobs:
+  descargar:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Descargar datos
+        env:
+          APIFOOTBALL_KEY: ${{ secrets.APIFOOTBALL_KEY }}
+        run: |
+          if [ -z "$APIFOOTBALL_KEY" ]; then echo "::error::Falta el secreto APIFOOTBALL_KEY"; exit 1; fi
+          python -u api_to_csv.py
+      - name: Commit y push
+        run: |
+          git config user.name "Cron analista-futbol"
+          git config user.email "cron@analista-futbol.local"
+          git add -u
+          # api_to_csv termina en 0 aunque la API no devuelva nada: sin
+          # cambios en los partidos, la corrida queda en rojo a proposito.
+          if git diff --cached --quiet -- futbol_partidos.csv; then
+            echo "::error::futbol_partidos.csv sin cambios: revisar plan o cuota de api-football"; exit 1
+          fi
+          git commit -m "Actualizacion automatica del cron ($(date -u +%Y-%m-%dT%H:%M:%SZ))"
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
