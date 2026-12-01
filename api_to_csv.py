@@ -1,6 +1,7 @@
 import json
 import os
 import re
+import time
 import requests
 import pandas as pd
 from datetime import datetime, timedelta
@@ -283,13 +284,40 @@ def _paso(nombre):
     _PEDIDOS["paso"] = nombre
 
 
+INTERVALO_MIN_S = 0.25
+ESPERAS_429 = (15, 30, 60)
+
+
+def _es_429(resp):
+    if getattr(resp, "status_code", None) == 429:
+        return True
+    try:
+        errores = resp.json().get("errors")
+    except Exception:
+        return False
+    return isinstance(errores, dict) and "rateLimit" in errores
+
+
 def _get_api(url, **kwargs):
     """requests.get para api-football que cuenta el pedido en el paso actual
     y guarda cuantos quedan en el dia (header x-ratelimit-requests-remaining,
-    confirmado en vivo el 2026-09-26)."""
-    resp = requests.get(url, **kwargs)
-    paso = _PEDIDOS["paso"]
-    _PEDIDOS["por_paso"][paso] = _PEDIDOS["por_paso"].get(paso, 0) + 1
+    confirmado en vivo el 2026-09-26).
+
+    01/12/2026: no pasa de ~240 pedidos por minuto (el plan Pro corta en 300)
+    y reintenta los 429 (por status o por errors.rateLimit). En GitHub Actions
+    el cron corrio tan rapido que 429 dejo vacias stats ya guardadas."""
+    for intento, espera in enumerate(ESPERAS_429 + (None,)):
+        falta = _PEDIDOS.get("ultimo", 0.0) + INTERVALO_MIN_S - time.monotonic()
+        if falta > 0:
+            time.sleep(falta)
+        _PEDIDOS["ultimo"] = time.monotonic()
+        resp = requests.get(url, **kwargs)
+        paso = _PEDIDOS["paso"]
+        _PEDIDOS["por_paso"][paso] = _PEDIDOS["por_paso"].get(paso, 0) + 1
+        if espera is None or not _es_429(resp):
+            break
+        print(f"  429 de api-football: espera {espera} s (reintento {intento + 1})")
+        time.sleep(espera)
     restantes = getattr(resp, "headers", {}).get("x-ratelimit-requests-remaining")
     if restantes is not None:
         _PEDIDOS["restantes_dia"] = restantes

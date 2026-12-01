@@ -32,6 +32,8 @@ jobs:
         run: |
           if [ -z "$APIFOOTBALL_KEY" ]; then echo "::error::Falta el secreto APIFOOTBALL_KEY"; exit 1; fi
           python -u api_to_csv.py
+      - name: Control de datos perdidos
+        run: python verificar_descarga.py
       - name: Commit y push
         run: |
           git config user.name "Cron analista-futbol"
