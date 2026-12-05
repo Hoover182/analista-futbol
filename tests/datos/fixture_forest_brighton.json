@@ -1,0 +1,246 @@
+{
+ "fixture": {
+  "id": 1557505,
+  "referee": "Chris Kavanagh",
+  "timezone": "UTC",
+  "date": "2026-12-05T17:30:00+00:00",
+  "timestamp": 1796491800,
+  "periods": {
+   "first": null,
+   "second": null
+  },
+  "venue": {
+   "id": 566,
+   "name": "City Ground",
+   "city": "Nottingham"
+  },
+  "status": {
+   "long": "Match Finished",
+   "short": "FT",
+   "elapsed": 90,
+   "extra": null
+  }
+ },
+ "league": {
+  "id": 39,
+  "name": "Premier League",
+  "country": "England",
+  "logo": "https://media.api-sports.io/football/leagues/39.png",
+  "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+  "season": 2026,
+  "round": "Regular Season - 14",
+  "standings": true
+ },
+ "teams": {
+  "home": {
+   "id": 65,
+   "name": "Nottingham Forest",
+   "logo": "https://media.api-sports.io/football/teams/65.png",
+   "winner": null
+  },
+  "away": {
+   "id": 51,
+   "name": "Brighton",
+   "logo": "https://media.api-sports.io/football/teams/51.png",
+   "winner": null
+  }
+ },
+ "goals": {
+  "home": 0,
+  "away": 0
+ },
+ "score": {
+  "halftime": {
+   "home": 0,
+   "away": 0
+  },
+  "fulltime": {
+   "home": 0,
+   "away": 0
+  },
+  "extratime": {
+   "home": null,
+   "away": null
+  },
+  "penalty": {
+   "home": null,
+   "away": null
+  }
+ },
+ "statistics": [
+  {
+   "team": {
+    "id": 65,
+    "name": "Nottingham Forest",
+    "logo": "https://media.api-sports.io/football/teams/65.png"
+   },
+   "statistics": [
+    {
+     "type": "expected_goals",
+     "value": "1.58"
+    },
+    {
+     "type": "Passes accurate",
+     "value": 255
+    },
+    {
+     "type": "Shots insidebox",
+     "value": 10
+    },
+    {
+     "type": "Shots outsidebox",
+     "value": 4
+    },
+    {
+     "type": "Blocked Shots",
+     "value": 5
+    },
+    {
+     "type": "Free Kicks",
+     "value": 10
+    },
+    {
+     "type": "Shots on Goal",
+     "value": 2
+    },
+    {
+     "type": "Goalkeeper Saves",
+     "value": 1
+    },
+    {
+     "type": "Shots off Goal",
+     "value": 7
+    },
+    {
+     "type": "Total passes",
+     "value": 359
+    },
+    {
+     "type": "Total Shots",
+     "value": 14
+    },
+    {
+     "type": "Yellow Cards",
+     "value": 1
+    },
+    {
+     "type": "Corner Kicks",
+     "value": 5
+    },
+    {
+     "type": "Offsides",
+     "value": 0
+    },
+    {
+     "type": "Fouls",
+     "value": 9
+    },
+    {
+     "type": "Red Cards",
+     "value": 0
+    },
+    {
+     "type": "Ball Possession",
+     "value": "36%"
+    }
+   ]
+  },
+  {
+   "team": {
+    "id": 51,
+    "name": "Brighton",
+    "logo": "https://media.api-sports.io/football/teams/51.png"
+   },
+   "statistics": [
+    {
+     "type": "expected_goals",
+     "value": "1.39"
+    },
+    {
+     "type": "Passes accurate",
+     "value": 531
+    },
+    {
+     "type": "Shots insidebox",
+     "value": 11
+    },
+    {
+     "type": "Shots outsidebox",
+     "value": 5
+    },
+    {
+     "type": "Blocked Shots",
+     "value": 8
+    },
+    {
+     "type": "Free Kicks",
+     "value": 8
+    },
+    {
+     "type": "Shots on Goal",
+     "value": 1
+    },
+    {
+     "type": "Goalkeeper Saves",
+     "value": 2
+    },
+    {
+     "type": "Shots off Goal",
+     "value": 7
+    },
+    {
+     "type": "Total passes",
+     "value": 638
+    },
+    {
+     "type": "Total Shots",
+     "value": 16
+    },
+    {
+     "type": "Yellow Cards",
+     "value": 2
+    },
+    {
+     "type": "Corner Kicks",
+     "value": 4
+    },
+    {
+     "type": "Offsides",
+     "value": 1
+    },
+    {
+     "type": "Fouls",
+     "value": 10
+    },
+    {
+     "type": "Red Cards",
+     "value": 0
+    },
+    {
+     "type": "Ball Possession",
+     "value": "64%"
+    }
+   ]
+  }
+ ],
+ "lineups": [
+  {
+   "team": {
+    "id": 65,
+    "name": "Nottingham Forest",
+    "logo": "https://media.api-sports.io/football/teams/65.png",
+    "colors": null
+   },
+   "formation": "3-4-2-1"
+  },
+  {
+   "team": {
+    "id": 51,
+    "name": "Brighton",
+    "logo": "https://media.api-sports.io/football/teams/51.png",
+    "colors": null
+   },
+   "formation": "4-2-3-1"
+  }
+ ]
+}

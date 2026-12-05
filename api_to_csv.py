@@ -389,13 +389,69 @@ def obtener_estadisticas_partido(fixture_id):
     return data.get("response", [])
 
 
+# Estadisticas de estilo de juego (pases, tiros por zona, fueras de juego).
+# Vienen en la MISMA respuesta de /fixtures/statistics que ya se pide para
+# corners y tiros: no cuestan pedidos extra. Las columnas ya existian en el
+# CSV (solo llenas en 79 partidos del Mundial) con este significado,
+# verificado contra esas filas: tiros_fuera = "Shots off Goal" (afuera del
+# arco, NO afuera del area), tiros_dentro = "Shots insidebox".
+ESTADISTICAS_ESTILO = {
+    "Total passes":    "pases_total",
+    "Passes accurate": "pases_precisos",
+    "Shots insidebox": "tiros_dentro",
+    "Shots off Goal":  "tiros_fuera",
+    "Blocked Shots":   "tiros_bloqueados",
+    "Offsides":        "fuera_juego",
+}
+COLUMNAS_ESTILO = [f"{c}_{lado}" for c in ESTADISTICAS_ESTILO.values()
+                   for lado in ("local", "visitante")]
+COLUMNAS_PARTIDO_ESTILO = ["formacion_local", "formacion_visitante",
+                           "minutos_goles_local", "minutos_goles_visitante"]
+
+
+def extraer_estadisticas_estilo(stats, local):
+    """Columnas de estilo desde la respuesta de /fixtures/statistics.
+    None (nunca 0) si la API no trae el dato, igual que corners o tiros."""
+    fila = {c: None for c in COLUMNAS_ESTILO}
+    for equipo_stats in stats or []:
+        nombre = normalizar_nombre_equipo(equipo_stats.get("team", {}).get("name", ""))
+        lado = "local" if nombre == local else "visitante"
+        for stat in equipo_stats.get("statistics", []):
+            col = ESTADISTICAS_ESTILO.get(stat.get("type", ""))
+            if col and stat.get("value") is not None:
+                fila[f"{col}_{lado}"] = _safe_int(stat.get("value"))
+    return fila
+
+
+def extraer_formaciones(lineups, local):
+    """Formacion titular de cada equipo ("4-2-3-1") desde /fixtures/lineups."""
+    fila = {"formacion_local": None, "formacion_visitante": None}
+    for equipo in lineups or []:
+        nombre = normalizar_nombre_equipo(equipo.get("team", {}).get("name", ""))
+        lado = "local" if nombre == local else "visitante"
+        fila[f"formacion_{lado}"] = equipo.get("formation") or None
+    return fila
+
+
+def obtener_formaciones(fixture_id, local):
+    data = api_get("fixtures/lineups", params={"fixture": fixture_id})
+    return extraer_formaciones(data.get("response", []), local)
+
+
 def obtener_datos_mitad(fixture_id, local, visitante):
     """Descarga eventos del partido y calcula goles/tarjetas por mitad."""
     data = api_get("fixtures/events", params={"fixture": fixture_id})
-    eventos = data.get("response", [])
-    
+    return calcular_datos_mitad(data.get("response", []), local)
+
+
+def calcular_datos_mitad(eventos, local):
+    """Goles/tarjetas por mitad y minutos de gol desde la lista de eventos
+    (la de /fixtures/events o la que trae /fixtures?ids=)."""
     gl_1t = gl_2t = gv_1t = gv_2t = 0
     tl_1t = tl_2t = tv_1t = tv_2t = 0
+    # Minuto de cada gol ("23;67;90"), por equipo. 45+2 se guarda como 45 y
+    # 90+3 como 90 (minuto "elapsed" de la API); prorroga = 91-120.
+    min_l, min_v = [], []
     
     for evento in eventos:
         minuto = evento.get("time", {}).get("elapsed", 0) or 0
@@ -419,9 +475,11 @@ def obtener_datos_mitad(fixture_id, local, visitante):
                 if es_local:
                     if es_1t: gl_1t += 1
                     else: gl_2t += 1
+                    min_l.append(minuto)
                 else:
                     if es_1t: gv_1t += 1
                     else: gv_2t += 1
+                    min_v.append(minuto)
         elif tipo == "Card" and "Yellow" in detalle:
             if es_local:
                 if es_1t: tl_1t += 1
@@ -435,6 +493,8 @@ def obtener_datos_mitad(fixture_id, local, visitante):
         "goles_visitante_1t": gv_1t, "goles_visitante_2t": gv_2t,
         "tarjetas_local_1t": tl_1t, "tarjetas_local_2t": tl_2t,
         "tarjetas_visitante_1t": tv_1t, "tarjetas_visitante_2t": tv_2t,
+        "minutos_goles_local": ";".join(str(m) for m in sorted(min_l)),
+        "minutos_goles_visitante": ";".join(str(m) for m in sorted(min_v)),
     }
 
 
@@ -742,7 +802,10 @@ def normalizar_liga_h2h(nombre, liga_id=None):
     return MAPEO_LIGAS_H2H.get(nombre, nombre)
 
 
-def construir_fila(fixture, liga_nombre):
+def construir_fila(fixture, liga_nombre, pedir_formacion=False):
+    # pedir_formacion: 1 pedido extra (/fixtures/lineups) por partido
+    # terminado. Solo lo usa la descarga diaria y el resync; el historial de
+    # equipos desconocidos tiene un tope de pedidos por equipo y no lo pide.
     f         = fixture.get("fixture", {})
     teams     = fixture.get("teams", {})
     goals     = fixture.get("goals", {})
@@ -770,9 +833,12 @@ def construir_fila(fixture, liga_nombre):
     posesion_l = posesion_v = None
     xg_l = xg_v = None
     atajadas_l = atajadas_v = None
+    estilo = {c: None for c in COLUMNAS_ESTILO}
+    formaciones = {"formacion_local": None, "formacion_visitante": None}
 
     if estado in ("FT", "AET"):
         stats = obtener_estadisticas_partido(fixture_id)
+        estilo = extraer_estadisticas_estilo(stats, local)
         if stats:
             # Tarjetas rojas es la UNICA metrica de esta lista que arranca en
             # 0 en vez de en None. La API devuelve "Red Cards": null (no 0)
@@ -840,7 +906,8 @@ def construir_fila(fixture, liga_nombre):
     mitad = {"goles_local_1t": None, "goles_local_2t": None,
              "goles_visitante_1t": None, "goles_visitante_2t": None,
              "tarjetas_local_1t": None, "tarjetas_local_2t": None,
-             "tarjetas_visitante_1t": None, "tarjetas_visitante_2t": None}
+             "tarjetas_visitante_1t": None, "tarjetas_visitante_2t": None,
+             "minutos_goles_local": None, "minutos_goles_visitante": None}
     if estado in ("FT", "AET", "PEN"):
         try:
             mitad = obtener_datos_mitad(fixture_id, local, visitante)
@@ -849,9 +916,15 @@ def construir_fila(fixture, liga_nombre):
                 mitad = {"goles_local_1t": None, "goles_local_2t": None,
                          "goles_visitante_1t": None, "goles_visitante_2t": None,
                          "tarjetas_local_1t": None, "tarjetas_local_2t": None,
-                         "tarjetas_visitante_1t": None, "tarjetas_visitante_2t": None}
+                         "tarjetas_visitante_1t": None, "tarjetas_visitante_2t": None,
+                         "minutos_goles_local": None, "minutos_goles_visitante": None}
         except Exception:
             pass
+        if pedir_formacion:
+            try:
+                formaciones = obtener_formaciones(fixture_id, local)
+            except Exception:
+                pass
 
     return {
         "fecha":                fecha,
@@ -891,6 +964,10 @@ def construir_fila(fixture, liga_nombre):
         "posesion_local":       posesion_l,
         "posesion_visitante":   posesion_v,
         "arbitro":              arbitro,
+        "minutos_goles_local":     mitad["minutos_goles_local"],
+        "minutos_goles_visitante": mitad["minutos_goles_visitante"],
+        **formaciones,
+        **estilo,
     }
 
 
@@ -971,7 +1048,7 @@ def resincronizar_resultados_ns():
                 if fila_actual.empty:
                     continue
                 liga_original = fila_actual["liga"].iloc[0]
-                actualizaciones[fid] = construir_fila(f, liga_original)
+                actualizaciones[fid] = construir_fila(f, liga_original, pedir_formacion=True)
         except Exception as e:
             print(f"  ERROR consultando lote de resync: {e}")
         time.sleep(0.15)
@@ -983,7 +1060,7 @@ def resincronizar_resultados_ns():
     # El loop de abajo solo escribe campos que ya existen en df.columns:
     # sin esto, goles_90 se perderia en silencio si el resync corre antes
     # que cualquier fila nueva haya creado las columnas.
-    for col in ("goles_90_local", "goles_90_visitante"):
+    for col in ("goles_90_local", "goles_90_visitante", *COLUMNAS_ESTILO, *COLUMNAS_PARTIDO_ESTILO):
         if col not in df.columns:
             df[col] = pd.NA
 
@@ -1194,8 +1271,10 @@ def actualizar_h2h_desactualizado(df, pares_forzados=None):
                 posesion_l = posesion_v = None
                 xg_l = xg_v = None
                 atajadas_l = atajadas_v = None
+                estilo = {c: None for c in COLUMNAS_ESTILO}
                 try:
                     stats_partido = obtener_estadisticas_partido(fid)
+                    estilo = extraer_estadisticas_estilo(stats_partido, nombre_local_real)
                     if stats_partido:
                         # rojas_l/rojas_v: null API -> 0 a proposito, ver el
                         # mismo comentario en construir_fila().
@@ -1273,6 +1352,7 @@ def actualizar_h2h_desactualizado(df, pares_forzados=None):
                     "xg_visitante": xg_v,
                     "atajadas_local": atajadas_l,
                     "atajadas_visitante": atajadas_v,
+                    **estilo,
                 })
                 fixture_ids_existentes.add(fid)
                 agregados += 1
@@ -2104,7 +2184,7 @@ def descargar_y_guardar_csv(dias_adelante=4, descarga_inicial=False, incluir_h2h
             for fixture in partidos:
                 estado = fixture.get("fixture", {}).get("status", {}).get("short", "")
                 if estado in ESTADOS_GUARDAR:
-                    filas.append(construir_fila(fixture, liga_nombre))
+                    filas.append(construir_fila(fixture, liga_nombre, pedir_formacion=True))
 
         except Exception as e:
             print(f"  Error en {liga_nombre}: {e}")
