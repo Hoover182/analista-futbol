@@ -1,0 +1,94 @@
+"""Cuotas de cierre: guarda las ultimas cuotas que api-football tiene de cada
+partido ya jugado (su ultima actualizacion es ~1 hora antes del inicio).
+
+Sirve para medir CLV (closing line value): si la cuota que tomamos es mejor
+que la cuota justa de cierre de Pinnacle, el pick tenia valor, salga o no.
+api-football guarda las cuotas ~7 dias despues del partido: hay que bajarlas
+antes de que se borren. Un archivo por dia: cierres/AAAA-MM-DD.csv.gz.
+
+Uso: python cuotas_cierre.py [AAAA-MM-DD ...]   (sin fechas: ayer y anteayer, UTC)
+"""
+import datetime as dt
+import os
+import sys
+import time
+
+import pandas as pd
+
+import api_to_csv as A
+
+CASAS = {4: "Pinnacle", 32: "Betano", 11: "1xBet", 8: "Bet365"}
+MERCADOS = {"Match Winner", "Double Chance", "Goals Over/Under", "Both Teams Score",
+            "Home Team Score a Goal", "Away Team Score a Goal"}
+CARPETA = "cierres"
+
+
+def filas_de_respuesta(response):
+    filas = []
+    for f in response:
+        base = {"fixture_id": f["fixture"]["id"], "inicio": f["fixture"]["date"],
+                "liga": f["league"]["name"], "actualizada": f.get("update")}
+        for b in f.get("bookmakers", []):
+            casa = CASAS.get(b["id"])
+            if not casa:
+                continue
+            for bet in b.get("bets", []):
+                if bet["name"] not in MERCADOS:
+                    continue
+                for v in bet.get("values", []):
+                    try:
+                        cuota = float(v["odd"])
+                    except (TypeError, ValueError):
+                        continue
+                    filas.append({**base, "casa": casa, "mercado": bet["name"],
+                                  "seleccion": str(v["value"]), "cuota": cuota})
+    return filas
+
+
+def bajar_dia(fecha):
+    filas, pagina, total = [], 1, 1
+    while pagina <= total:
+        data = A.api_get("odds", params={"date": fecha, "page": pagina})
+        if not data:
+            break
+        total = data.get("paging", {}).get("total", 1)
+        filas += filas_de_respuesta(data.get("response", []))
+        pagina += 1
+        time.sleep(0.2)
+    return pd.DataFrame(filas)
+
+
+def ids_seguidos():
+    """Solo partidos que estan en nuestro CSV: el resto no lo usamos y ocupa
+    ~7 veces mas (~350 KB por dia contra ~50 KB)."""
+    d = pd.read_csv(A.CSV_SALIDA, usecols=["fixture_id"], encoding="utf-8-sig")
+    return set(d.fixture_id.dropna().astype(int))
+
+
+def main(fechas):
+    os.makedirs(CARPETA, exist_ok=True)
+    seguidos = ids_seguidos()
+    for fecha in fechas:
+        df = bajar_dia(fecha)
+        if not df.empty:
+            df = df[df.fixture_id.isin(seguidos)]
+        ruta = os.path.join(CARPETA, f"{fecha}.csv.gz")
+        if df.empty:
+            print(f"{fecha}: sin cuotas (no se escribe nada)")
+            continue
+        if os.path.exists(ruta):  # no perder lo ya guardado si hoy la API trae menos
+            viejo = pd.read_csv(ruta)
+            viejo = viejo[~viejo.fixture_id.isin(df.fixture_id) & viejo.fixture_id.isin(seguidos)]
+            df = pd.concat([viejo, df], ignore_index=True)
+        df.sort_values(["fixture_id", "casa", "mercado", "seleccion"]).to_csv(ruta, index=False, compression="gzip")
+        print(f"{fecha}: {df.fixture_id.nunique()} partidos, {len(df)} cuotas, "
+              f"Pinnacle en {df[df.casa == 'Pinnacle'].fixture_id.nunique()}")
+
+
+if __name__ == "__main__":
+    hoy = dt.datetime.now(dt.timezone.utc).date()
+    fechas = sys.argv[1:] or [(hoy - dt.timedelta(days=d)).isoformat() for d in (2, 1)]
+    try:
+        main(fechas)
+    finally:
+        A._imprimir_resumen_pedidos()

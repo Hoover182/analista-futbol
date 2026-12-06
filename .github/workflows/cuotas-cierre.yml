@@ -1,0 +1,55 @@
+# Cuotas de cierre (Pinnacle, Betano, 1xBet, Bet365) de los partidos de los
+# ultimos 3 dias, para medir CLV de los picks (picks_v2/medir_clv.py).
+# api-football borra las cuotas ~7 dias despues del partido: si esto falla
+# varios dias seguidos se pierden. ~250 pedidos por corrida.
+name: Cuotas de cierre
+
+on:
+  schedule:
+    - cron: "40 11 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cron-datos
+  cancel-in-progress: false
+
+jobs:
+  cierres:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Bajar cuotas de cierre
+        env:
+          APIFOOTBALL_KEY: ${{ secrets.APIFOOTBALL_KEY }}
+        run: |
+          if [ -z "$APIFOOTBALL_KEY" ]; then echo "::error::Falta el secreto APIFOOTBALL_KEY"; exit 1; fi
+          python -u cuotas_cierre.py $(for d in 3 2 1; do date -u -d "-$d day" +%F; done)
+      - name: Commit y push
+        run: |
+          git config user.name "Cron analista-futbol"
+          git config user.email "cron@analista-futbol.local"
+          git add cierres
+          if git diff --cached --quiet; then echo "Sin cuotas nuevas"; exit 0; fi
+          git commit -m "Cuotas de cierre ($(date -u +%F))"
+          if [ "$GITHUB_REF" != refs/heads/main ]; then git show --stat HEAD; echo "Prueba: sin push"; exit 0; fi
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
+      - name: Aviso por Telegram si algo fallo
+        if: failure()
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          if [ -z "$TELEGRAM_BOT_TOKEN" ] || [ -z "$TELEGRAM_CHAT_ID" ]; then exit 0; fi
+          curl -s -X POST "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" \
+            --data-urlencode "chat_id=${TELEGRAM_CHAT_ID}" \
+            --data-urlencode "text=[analista-futbol] Fallo la descarga de cuotas de cierre: ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}" > /dev/null
