@@ -1,20 +1,29 @@
-"""Sistema de picks v2: busca apuestas donde Betano paga mas que la cuota
-justa de Pinnacle (la referencia de los profesionales), con las reglas del
-informe del 05/12/2026:
+"""Sistema de picks v2 para TODOS los mercados de Betano que trae api-football
+(1X2, doble oportunidad, handicaps, goles, totales de equipo, primer y segundo
+tiempo, corners, tarjetas, resultado exacto...). Reglas del informe del
+05/12/2026:
 
-- valor contra Pinnacle sin margen entre 2% y 10% (mas de 10% suele ser error);
+- valor = cuota de Betano x probabilidad justa - 1. Probabilidad justa por
+  nivel (ver referencia.py): Pinnacle directo (valor >= 2%), derivado de
+  Pinnacle (>= 3%) o consenso de otras casas (>= 4%). Mas de 10% = sospecha
+  de error o de reglas distintas: se descarta.
+- tarjetas y corners: ademas tienen que tener valor contra el consenso (las
+  casas cuentan distinto: una sola referencia no alcanza);
 - cuota de Betano entre 1,40 y 3,50;
 - afuera: finales, vueltas, eliminatorias, playoffs, copas y equipos con
   menos de 10 partidos en nuestra base;
-- un pick por partido, maximo 3 por dia, apuesta fija de 1 unidad (1% de la banca);
-- correrlo el mismo dia, lo mas cerca posible del partido: el valor se va
-  achicando a medida que se acerca el cierre.
+- un pick por partido, maximo 3 por dia para publicar; 1 unidad fija (1% de la
+  banca). Sin combinadas ni escaleras.
+- correrlo el mismo dia, cerca del partido.
 
-Uso: python picks_v2/buscar_picks.py [AAAA-MM-DD] [--registrar]
-(fecha en hora de Colombia; sin fecha: hoy)
+Jugadores: api-football no trae cuotas de jugadores de Betano (solo de
+Bet365), asi que no se pueden comparar automaticamente. Ver README.
+
+Uso: python picks_v2/buscar_picks.py [AAAA-MM-DD] [--registrar] [--todos]
 """
 import datetime as dt
 import os
+import re
 import sys
 import time
 
@@ -23,37 +32,47 @@ import pandas as pd
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import api_to_csv as A  # noqa: E402
-from comun import DECISIVO, RAIZ, prob_justa  # noqa: E402
-from medir_clv import REGISTRO  # noqa: E402
+from comun import DECISIVO, RAIZ  # noqa: E402
+from referencia import NIVEL_VALOR_MIN, ORDEN, precios_por_nivel  # noqa: E402
 
-EV_MIN, EV_MAX = 0.02, 0.10
+REGISTRO = os.path.join(RAIZ, "picks_v2", "registro_picks_v2.csv")
+EV_MAX = 0.10
 CUOTA_MIN, CUOTA_MAX = 1.40, 3.50
 MAX_POR_DIA = 3
 MIN_PARTIDOS = 10
-MERCADOS = ("Match Winner", "Double Chance", "Goals Over/Under")
-COPA = __import__("re").compile(r"cup|copa|pokal|beker|ta[cç]a|coupe|coppa|trophy|shield|friendl", __import__("re").I)
-NOMBRE = {"Home": "gana {L}", "Draw": "empate", "Away": "gana {V}", "Home/Draw": "{L} o empate",
-          "Draw/Away": "{V} o empate", "Home/Away": "no hay empate"}
+COPA = re.compile(r"cup|copa|pokal|beker|ta[cç]a|coupe|coppa|trophy|shield|friendl", re.I)
+DOBLE_CHEQUEO = re.compile(r"cards|corners", re.I)
+ES = {"Match Winner": "Resultado", "Double Chance": "Doble oportunidad", "Home/Away": "Empate no va",
+      "Asian Handicap": "Handicap asiatico", "Goals Over/Under": "Goles", "Both Teams Score": "Ambos marcan",
+      "Total - Home": "Goles de {L}", "Total - Away": "Goles de {V}", "Corners Over Under": "Corners",
+      "Home Corners Over/Under": "Corners de {L}", "Away Corners Over/Under": "Corners de {V}",
+      "Cards Over/Under": "Tarjetas", "Home Team Total Cards": "Tarjetas de {L}", "Away Team Total Cards": "Tarjetas de {V}",
+      "Corners Asian Handicap": "Handicap de corners", "Cards Asian Handicap": "Handicap de tarjetas",
+      "First Half Winner": "Resultado 1er tiempo", "Goals Over/Under First Half": "Goles 1er tiempo",
+      "Second Half Winner": "Resultado 2do tiempo", "Exact Score": "Resultado exacto"}
 
 
-def texto(sel, L, V):
-    if sel in NOMBRE:
-        return NOMBRE[sel].format(L=L, V=V)
-    lado, linea = sel.split()
-    return f"{'mas' if lado == 'Over' else 'menos'} de {linea} goles"
+def texto(m, sel, L, V):
+    base = ES.get(m, m).format(L=L, V=V)
+    s = (str(sel).replace("Home", L).replace("Away", V).replace("Draw", "empate").replace("Over", "mas de")
+         .replace("Under", "menos de").replace("Yes", "si").replace("No", "no"))
+    return f"{base}: {s}"
 
 
 def cuotas_fixture(fid):
     r = A.api_get("odds", params={"fixture": fid}).get("response", [])
-    out = {}
     if not r:
-        return out
-    for b in r[0].get("bookmakers", []):
-        casa = {4: "Pinnacle", 32: "Betano"}.get(b["id"])
-        if casa:
-            out[casa] = {bet["name"]: {str(v["value"]): float(v["odd"]) for v in bet["values"]}
-                         for bet in b["bets"] if bet["name"] in MERCADOS}
-    return out
+        return {}
+    return {b["name"]: {bet["name"]: {str(v["value"]): float(v["odd"]) for v in bet["values"]
+                                      if _es_num(v["odd"])} for bet in b["bets"]}
+            for b in r[0].get("bookmakers", [])}
+
+
+def _es_num(x):
+    try:
+        return float(x) > 1
+    except (TypeError, ValueError):
+        return False
 
 
 def candidatos(fecha_bog):
@@ -68,10 +87,34 @@ def candidatos(fecha_bog):
     return hoy
 
 
-def main(fecha_bog, registrar):
+def evaluar(casas):
+    """Todas las selecciones de Betano que cumplen las reglas, con su valor."""
+    if "Betano" not in casas:
+        return []
+    precios = precios_por_nivel(casas)
+    out = []
+    for m, sels in casas["Betano"].items():
+        for sel, cuota in sels.items():
+            niveles = precios.get((m, sel))
+            if not niveles or not (CUOTA_MIN <= cuota <= CUOTA_MAX):
+                continue
+            nivel = next(n for n in ORDEN if n in niveles)
+            p = niveles[nivel]
+            ev = cuota * p - 1
+            if not (NIVEL_VALOR_MIN[nivel] <= ev <= EV_MAX):
+                continue
+            if DOBLE_CHEQUEO.search(m) and (nivel == "consenso" or "consenso" not in niveles
+                                            or cuota * niveles["consenso"] - 1 < 0):
+                continue
+            out.append(dict(mercado=m, seleccion=sel, cuota_tomada=cuota, prob_justa=round(p, 4),
+                            nivel=nivel, valor=round(ev, 4)))
+    return out
+
+
+def main(fecha_bog, registrar, todos):
     hoy = candidatos(fecha_bog)
     print(f"{len(hoy)} partidos sin empezar el {fecha_bog} (hora Colombia)")
-    descartes = {"copa": 0, "poca historia": 0, "decisivo": 0, "sin Pinnacle/Betano": 0}
+    desc = {"copa": 0, "poca historia": 0, "decisivo": 0, "sin cuotas de Betano": 0}
     rondas = {}
     ids = hoy.fixture_id.astype(int).tolist()
     for i in range(0, len(ids), 20):
@@ -81,46 +124,46 @@ def main(fecha_bog, registrar):
     for _, p in hoy.iterrows():
         fid = int(p.fixture_id)
         if COPA.search(p.liga):
-            descartes["copa"] += 1; continue
+            desc["copa"] += 1; continue
         if p.n_min < MIN_PARTIDOS:
-            descartes["poca historia"] += 1; continue
+            desc["poca historia"] += 1; continue
         if DECISIVO.search(rondas.get(fid, "")):
-            descartes["decisivo"] += 1; continue
-        c = cuotas_fixture(fid); time.sleep(0.15)
-        if "Pinnacle" not in c or "Betano" not in c:
-            descartes["sin Pinnacle/Betano"] += 1; continue
-        mejores = []
-        for merc, sels in c["Betano"].items():
-            for sel, cuota in sels.items():
-                if merc == "Goals Over/Under" and sel.split()[-1] not in ("1.5", "2.5", "3.5"):
-                    continue
-                pj = prob_justa(c["Pinnacle"], merc, sel)
-                if pd.isna(pj):
-                    continue
-                ev = cuota * pj - 1
-                if EV_MIN <= ev <= EV_MAX and CUOTA_MIN <= cuota <= CUOTA_MAX:
-                    mejores.append((ev, merc, sel, cuota, pj))
-        if mejores:
-            ev, merc, sel, cuota, pj = max(mejores)
-            picks.append(dict(fecha_registro=pd.Timestamp.now(tz="UTC").isoformat(timespec="seconds"),
-                              fixture_id=fid, inicio=p.inicio.tz_convert("America/Bogota").strftime("%H:%M"),
-                              liga=p.liga, partido=f"{p.equipo_local} - {p.equipo_visitante}",
-                              ronda=rondas.get(fid, ""), mercado=merc, seleccion=sel,
-                              pick=texto(sel, p.equipo_local, p.equipo_visitante),
-                              cuota_tomada=cuota, casa="Betano", prob_justa=round(pj, 4), valor=round(ev, 4), stake=1))
-    print("Descartados:", descartes)
+            desc["decisivo"] += 1; continue
+        casas = cuotas_fixture(fid); time.sleep(0.15)
+        sel = evaluar(casas)
+        if "Betano" not in casas:
+            desc["sin cuotas de Betano"] += 1; continue
+        for s in sel:
+            picks.append(dict(fecha_registro=pd.Timestamp.now(tz="UTC").isoformat(timespec="seconds"), fixture_id=fid,
+                              inicio=p.inicio.tz_convert("America/Bogota").strftime("%H:%M"), liga=p.liga,
+                              partido=f"{p.equipo_local} - {p.equipo_visitante}", ronda=rondas.get(fid, ""),
+                              pick=texto(s["mercado"], s["seleccion"], p.equipo_local, p.equipo_visitante),
+                              casa="Betano", stake=1, **s))
+    print("Descartados:", desc)
     if not picks:
         print("Hoy no hay picks con valor. Es una respuesta valida: no se apuesta.")
         return
-    t = pd.DataFrame(picks).sort_values("valor", ascending=False).head(MAX_POR_DIA)
-    pd.set_option("display.width", 220)
-    print(t[["inicio", "liga", "partido", "pick", "cuota_tomada", "prob_justa", "valor"]].to_string(index=False))
+    t = pd.DataFrame(picks).sort_values("valor", ascending=False)
+    pd.set_option("display.width", 250); pd.set_option("display.max_colwidth", 60)
+    cols = ["inicio", "partido", "pick", "cuota_tomada", "prob_justa", "nivel", "valor"]
+    if todos:
+        print(f"\nTodas las selecciones con valor ({len(t)}):")
+        print(t[cols].to_string(index=False))
+    elegidos = t.drop_duplicates("fixture_id").head(MAX_POR_DIA)
+    print(f"\nPICKS DEL DIA (1 por partido, maximo {MAX_POR_DIA}):")
+    print(elegidos[cols].to_string(index=False))
     print("Apuesta: 1 unidad (1% de la banca) cada uno, por separado. Sin combinadas ni escaleras.")
     if registrar:
-        cols = ["fecha_registro", "fixture_id", "partido", "ronda", "mercado", "seleccion", "pick",
-                "cuota_tomada", "casa", "prob_justa", "valor", "stake"]
+        cols_reg = ["fecha_registro", "fixture_id", "partido", "ronda", "mercado", "seleccion", "pick",
+                    "cuota_tomada", "casa", "prob_justa", "nivel", "valor", "stake"]
         nuevo = not os.path.exists(REGISTRO)
-        t[cols].to_csv(REGISTRO, mode="a", header=nuevo, index=False)
+        if not nuevo:
+            viejo = pd.read_csv(REGISTRO)
+            for c in cols_reg:
+                if c not in viejo.columns:
+                    viejo[c] = pd.NA
+            viejo[cols_reg].to_csv(REGISTRO, index=False)
+        elegidos[cols_reg].to_csv(REGISTRO, mode="a", header=nuevo, index=False)
         print(f"Registrados en {REGISTRO}")
 
 
@@ -128,6 +171,6 @@ if __name__ == "__main__":
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     fecha = args[0] if args else dt.datetime.now(dt.timezone(dt.timedelta(hours=-5))).date().isoformat()
     try:
-        main(fecha, "--registrar" in sys.argv)
+        main(fecha, "--registrar" in sys.argv, "--todos" in sys.argv)
     finally:
         A._imprimir_resumen_pedidos()

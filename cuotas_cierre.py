@@ -21,6 +21,8 @@ CASAS = {4: "Pinnacle", 32: "Betano", 11: "1xBet", 8: "Bet365"}
 MERCADOS = {"Match Winner", "Double Chance", "Goals Over/Under", "Both Teams Score",
             "Home Team Score a Goal", "Away Team Score a Goal"}
 CARPETA = "cierres"
+COMPLETOS = os.path.join(CARPETA, "completos")  # todas las casas y mercados, solo partidos con pick
+REGISTRO = os.path.join("picks_v2", "registro_picks_v2.csv")
 
 
 def filas_de_respuesta(response):
@@ -45,7 +47,23 @@ def filas_de_respuesta(response):
     return filas
 
 
-def bajar_dia(fecha):
+def guardar_completos(response, con_pick):
+    import gzip, json
+    os.makedirs(COMPLETOS, exist_ok=True)
+    for f in response:
+        fid = f["fixture"]["id"]
+        if fid in con_pick:
+            with gzip.open(os.path.join(COMPLETOS, f"{fid}.json.gz"), "wt", encoding="utf-8") as fh:
+                json.dump(f, fh)
+
+
+def ids_con_pick():
+    if not os.path.exists(REGISTRO):
+        return set()
+    return set(pd.read_csv(REGISTRO).fixture_id.dropna().astype(int))
+
+
+def bajar_dia(fecha, con_pick=frozenset()):
     filas, pagina, total = [], 1, 1
     while pagina <= total:
         data = A.api_get("odds", params={"date": fecha, "page": pagina})
@@ -53,6 +71,7 @@ def bajar_dia(fecha):
             break
         total = data.get("paging", {}).get("total", 1)
         filas += filas_de_respuesta(data.get("response", []))
+        guardar_completos(data.get("response", []), con_pick)
         pagina += 1
         time.sleep(0.2)
     return pd.DataFrame(filas)
@@ -68,8 +87,9 @@ def ids_seguidos():
 def main(fechas):
     os.makedirs(CARPETA, exist_ok=True)
     seguidos = ids_seguidos()
+    con_pick = ids_con_pick()
     for fecha in fechas:
-        df = bajar_dia(fecha)
+        df = bajar_dia(fecha, con_pick)
         if not df.empty:
             df = df[df.fixture_id.isin(seguidos)]
         ruta = os.path.join(CARPETA, f"{fecha}.csv.gz")

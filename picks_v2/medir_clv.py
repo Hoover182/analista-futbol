@@ -11,7 +11,24 @@ import numpy as np
 import pandas as pd
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from comun import RAIZ, cargar_cierres, cuotas_de, gana, prob_justa  # noqa: E402
+from comun import RAIZ, cargar_cierres, cuotas_de, prob_justa  # noqa: E402
+from liquidar import liquidar  # noqa: E402
+from referencia import precios_justos  # noqa: E402
+
+
+def cierre_completo(fid):
+    """Precios justos de cierre desde el archivo completo del partido, si existe."""
+    import gzip, json
+    ruta = os.path.join(RAIZ, "cierres", "completos", f"{fid}.json.gz")
+    if not os.path.exists(ruta):
+        return None
+    with gzip.open(ruta, "rt", encoding="utf-8") as fh:
+        f = json.load(fh)
+    casas = {}
+    for b in f.get("bookmakers", []):
+        casas[b["name"]] = {bet["name"]: {str(v["value"]): float(v["odd"]) for v in bet["values"]
+                                           if str(v["odd"]).replace(".", "", 1).isdigit()} for bet in b["bets"]}
+    return precios_justos(casas)
 
 REGISTRO = os.path.join(RAIZ, "picks_v2", "registro_picks_v2.csv")
 
@@ -23,16 +40,18 @@ def medir(registro, cierres, partidos):
     filas = []
     for _, p in registro.iterrows():
         fid = int(p.fixture_id)
-        pin = cuotas_de(cierres, fid, "Pinnacle")
-        pj = prob_justa(pin, p.mercado, str(p.seleccion)) if pin else np.nan
+        completo = cierre_completo(fid)
+        if completo is not None:
+            pj = completo.get((p.mercado, str(p.seleccion)), (np.nan, None))[0]
+        else:
+            pin = cuotas_de(cierres, fid, "Pinnacle")
+            pj = prob_justa(pin, p.mercado, str(p.seleccion)) if pin else np.nan
         clv = p.cuota_tomada * pj - 1 if pd.notna(pj) else np.nan
         res = np.nan
         if fid in goles.index:
-            g = goles.loc[fid]
-            if g.estado in ("FT", "AET", "PEN"):
-                gl = g.goles_90_local if pd.notna(g.get("goles_90_local")) else g.goles_local
-                gv = g.goles_90_visitante if pd.notna(g.get("goles_90_visitante")) else g.goles_visitante
-                res = (p.cuota_tomada - 1) * p.stake if gana(p.mercado, str(p.seleccion), gl, gv) else -p.stake
+            factor = liquidar(p.mercado, str(p.seleccion), goles.loc[fid].to_dict())
+            if factor is not None:
+                res = factor * (p.cuota_tomada - 1) * p.stake if factor > 0 else factor * p.stake
         filas.append({**p.to_dict(), "prob_justa_cierre": pj, "clv": clv, "ganancia": res})
     return pd.DataFrame(filas)
 
