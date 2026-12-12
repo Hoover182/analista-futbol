@@ -32,9 +32,11 @@ def problemas(antes, despues):
     cols = [c for c in STATS if c in a.columns and c in b.columns]
     x = a[cols].apply(pd.to_numeric, errors="coerce").fillna(0).sum(axis=1)
     y = b[cols].apply(pd.to_numeric, errors="coerce").fillna(0).sum(axis=1)
-    vacios = int((ter & (x > 0) & ~(y > 0)).sum())
+    sin_stats = ter & (x > 0) & ~(y > 0)
+    vacios = int(sin_stats.sum())
     if vacios > MAX_SIN_STATS:
-        out.append(f"{vacios} terminados perdieron sus estadisticas")
+        ids = ", ".join(str(int(i)) for i in sin_stats[sin_stats].index[:15])
+        out.append(f"{vacios} terminados perdieron sus estadisticas (fixture_id {ids})")
     return out
 
 

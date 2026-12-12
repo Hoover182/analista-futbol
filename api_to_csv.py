@@ -971,6 +971,55 @@ def construir_fila(fixture, liga_nombre, pedir_formacion=False):
     }
 
 
+TERMINADOS_FUSION = ("FT", "AET", "PEN")
+STATS_FUSION = ["corners_local", "corners_visitante", "tiros_arco_local", "tiros_arco_visitante",
+                "tiros_total_local", "tiros_total_visitante", "posesion_local", "posesion_visitante"]
+
+
+def fusionar_sin_perder(df_existente, df_nuevo, etiqueta="descarga"):
+    """Une df_nuevo sobre df_existente por fixture_id (gana la fila nueva),
+    pero si el partido ya estaba terminado y la fila nueva tambien lo esta,
+    los campos que la API devolvio vacios se rellenan con lo que ya habia.
+
+    12/12/2026: la descarga diaria vuelve a pedir los partidos desde 2 dias
+    antes del ultimo terminado de cada liga y reconstruye cada fila con un
+    /fixtures/statistics nuevo. Cuando ese pedido volvia vacio (timeout o la
+    API sin stats ese rato), la fila nueva pisaba entera a la vieja y se
+    perdian estadisticas ya guardadas: verificar_descarga.py freno las
+    corridas del 08, 10, 11 y 12/12 (6 a 10 partidos por corrida).
+    Un valor nuevo no vacio siempre gana (correcciones de la API)."""
+    df_nuevo = df_nuevo.copy()
+    viejos = df_existente[df_existente["fixture_id"].notna()
+                          & df_existente["estado"].isin(TERMINADOS_FUSION)]
+    viejos = viejos.assign(fixture_id=viejos["fixture_id"].astype("int64"))
+    viejos = viejos.drop_duplicates("fixture_id", keep="last").set_index("fixture_id")
+
+    ids_nuevos = pd.to_numeric(df_nuevo["fixture_id"], errors="coerce")
+    mask = (ids_nuevos.isin(viejos.index) & df_nuevo["estado"].isin(TERMINADOS_FUSION)).to_numpy()
+    protegidos = []
+    if mask.any():
+        cols = [c for c in df_nuevo.columns if c in viejos.columns and c != "fixture_id"]
+        ids = ids_nuevos[mask].astype("int64").to_numpy()
+        actual = df_nuevo.loc[mask, cols].reset_index(drop=True)
+        previo = viejos.loc[ids, cols].reset_index(drop=True)
+        hueco = actual.isna() & previo.notna()
+        stats = [c for c in STATS_FUSION if c in cols]
+        protegidos = [int(i) for i, s in zip(ids, hueco[stats].any(axis=1)) if s]
+        relleno = actual.mask(hueco, previo)
+        relleno.index = df_nuevo.index[mask]
+        for c in cols:
+            df_nuevo[c] = df_nuevo[c].astype(object)
+            df_nuevo.loc[mask, c] = relleno[c].astype(object)
+
+    if protegidos:
+        muestra = ", ".join(str(i) for i in protegidos[:15])
+        print(f"  [{etiqueta}] {len(protegidos)} terminados volvieron sin estadisticas de la API: "
+              f"se conservan las ya guardadas (fixture_id {muestra}{' ...' if len(protegidos) > 15 else ''})")
+
+    df = pd.concat([df_existente, df_nuevo], ignore_index=True)
+    return df.drop_duplicates(subset=["fixture_id"], keep="last"), protegidos
+
+
 def obtener_ultima_fecha_liga(liga_nombre):
     try:
         df = pd.read_csv(CSV_SALIDA)
@@ -1373,8 +1422,7 @@ def actualizar_h2h_desactualizado(df, pares_forzados=None):
     if filas_nuevas:
         df_nuevo_h2h = pd.DataFrame(filas_nuevas)
         df_actual = pd.read_csv(CSV_SALIDA, encoding="utf-8-sig")
-        df_actualizado = pd.concat([df_actual, df_nuevo_h2h], ignore_index=True)
-        df_actualizado = df_actualizado.drop_duplicates(subset=["fixture_id"], keep="last")
+        df_actualizado, _ = fusionar_sin_perder(df_actual, df_nuevo_h2h, "H2H")
         df_actualizado.to_csv(CSV_SALIDA, index=False, encoding="utf-8-sig")
         print(f"  CSV actualizado con {len(filas_nuevas)} enfrentamientos H2H nuevos")
 
@@ -1605,8 +1653,7 @@ def backfillear_equipos_desconocidos_internacionales():
     if filas_nuevas:
         df_nuevo = pd.DataFrame(filas_nuevas)
         df_actual = pd.read_csv(CSV_SALIDA, encoding="utf-8-sig")
-        df_actualizado = pd.concat([df_actual, df_nuevo], ignore_index=True)
-        df_actualizado = df_actualizado.drop_duplicates(subset=["fixture_id"], keep="last")
+        df_actualizado, _ = fusionar_sin_perder(df_actual, df_nuevo, "equipos desconocidos")
         df_actualizado.to_csv(CSV_SALIDA, index=False, encoding="utf-8-sig")
         print(f"  CSV actualizado con {len(filas_nuevas)} partidos nuevos de equipos desconocidos")
 
@@ -2211,8 +2258,7 @@ def descargar_y_guardar_csv(dias_adelante=4, descarga_inicial=False, incluir_h2h
     try:
         df_existente = pd.read_csv(CSV_SALIDA)
         df_antes_jugadores = df_existente.copy()
-        df_combined  = pd.concat([df_existente, df_nuevo], ignore_index=True)
-        df_combined  = df_combined.drop_duplicates(subset=["fixture_id"], keep="last")
+        df_combined, _ = fusionar_sin_perder(df_existente, df_nuevo, "descarga diaria")
     except FileNotFoundError:
         df_antes_jugadores = pd.DataFrame(columns=["fixture_id", "estado"])
         df_combined = df_nuevo
