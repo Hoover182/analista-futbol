@@ -30,3 +30,15 @@ Informativo (no decide): log loss, cuánto cambia P(ambos marcan) en promedio, c
 de Betano, y el caso Porto - Nacional.
 
 Si B entra: se cambia `referencia.py` en esta rama (`fix/btts-pinnacle-totales`); llevarlo a main pide el sí de Hoover.
+
+## Resultado (24/12/2026, después del commit 9f6561f)
+280 partidos (13-23/12) con 1X2, total y totales por equipo de Pinnacle al cierre y resultado.
+- Brier A 0,24077 vs B 0,24100: d = −0,00023, IC90 [−0,00082; +0,00033]. **B NO ENTRA** (media < 0).
+- Log loss A 0,6744 vs B 0,6749. B ajustó distinto de A en 173 partidos; en esos tampoco mejora (0,2319 vs 0,2323).
+  Cambio medio de P(ambos marcan) 0,25 puntos (máx. 7,3). No cambia de lado ningún caso contra la cuota de Betano (80 con cuota).
+- Porto - Nacional: B no ajusta con el error < 1e-3 (un Dixon-Coles de 3 parámetros no concilia Porto a 1,10 con Nacional
+  marcando 38,7 % según su línea directa) y vuelve a A: ambos marcan NO 69,3 % (justo 1,44). La línea directa de Nacional
+  implica NO ≈ 63 %. La diferencia es real, pero esta variante no la arregla.
+- Informativo: ambos marcan salió 59,6 % y los dos precios prometían ~53,6 % (muestra chica, un solo período).
+Queda la versión A en `referencia.py` (TOTALES_EQUIPO = None). Otra idea (ambos marcan directo de las dos líneas de equipo
+con una corrección por dependencia) pide pre-registro nuevo y partidos posteriores al 23/12.

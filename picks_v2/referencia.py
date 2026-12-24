@@ -69,16 +69,28 @@ def _dc(lh, la, rho, n=11):
     return {k: v / s for k, v in d.items()}
 
 
-def distribucion(justas, mercado_1x2, mercado_ou):
+def distribucion(justas, mercado_1x2, mercado_ou, mercados_equipo=None):
     """Distribucion de marcadores tipo Dixon-Coles AJUSTADA a las lineas
     principales de Pinnacle (1X2 y total de goles sin margen). Mas estable que
-    el mercado de resultado exacto, que tiene mucho margen en las colas."""
-    from scipy.optimize import minimize
+    el mercado de resultado exacto, que tiene mucho margen en las colas.
+    mercados_equipo=("Total - Home", "Total - Away"): si Pinnacle los cotiza, sus Over x.5 entran
+    al ajuste (PREREGISTRO_btts_totales_equipo.md); si con ellos no ajusta, se vuelve a la version sin ellos."""
     h = justas.get((mercado_1x2, "Home")); x = justas.get((mercado_1x2, "Draw"))
     ous = [(float(k[1].split()[1]), p) for k, p in justas.items()
            if k[0] == mercado_ou and k[1].startswith("Over ") and float(k[1].split()[1]) % 1 == 0.5]
     if h is None or x is None or not ous:
         return None
+    eqs = [(i, float(k[1].split()[1]), p) for i, m in enumerate(mercados_equipo or ()) for k, p in justas.items()
+           if k[0] == m and k[1].startswith("Over ") and float(k[1].split()[1]) % 1 == 0.5]
+    if eqs:
+        d = _ajustar(h, x, ous, eqs)
+        if d:
+            return d
+    return _ajustar(h, x, ous, [])
+
+
+def _ajustar(h, x, ous, eqs):
+    from scipy.optimize import minimize
     def err(v):
         lh, la, rho = v
         if lh <= 0.05 or la <= 0.05 or abs(rho) > 0.3: return 9
@@ -86,6 +98,8 @@ def distribucion(justas, mercado_1x2, mercado_ou):
         e = (sum(p for (a, b), p in d.items() if a > b) - h) ** 2 + (sum(p for (a, b), p in d.items() if a == b) - x) ** 2
         for L, p in ous:
             e += (sum(q for (a, b), q in d.items() if a + b > L) - p) ** 2
+        for i, L, p in eqs:
+            e += (sum(q for ab, q in d.items() if ab[i] > L) - p) ** 2
         return e
     r = minimize(err, [1.4, 1.1, -0.05], method="Nelder-Mead", options={"xatol": 1e-5, "fatol": 1e-10, "maxiter": 2000})
     return _dc(*r.x) if r.fun < 1e-3 else None
@@ -150,6 +164,7 @@ def derivadas(dist, primer_tiempo=False):
 
 
 ORDEN = ("pinnacle", "pinnacle_marcador", "consenso")
+TOTALES_EQUIPO = None  # B = ("Total - Home", "Total - Away"): NO ENTRO en el pre-registro del 24/12 (Brier 0,2410 vs A 0,2408)
 
 
 def precios_por_nivel(casas):
@@ -185,7 +200,7 @@ def _precios(casas, todos=True):
         jp = justas_casa(pin)
         for key, p in derivadas(distribucion(jp, "First Half Winner", "Goals Over/Under First Half"), True).items():
             out.append((key, (p, "pinnacle_marcador")))
-        for key, p in derivadas(distribucion(jp, "Match Winner", "Goals Over/Under")).items():
+        for key, p in derivadas(distribucion(jp, "Match Winner", "Goals Over/Under", TOTALES_EQUIPO)).items():
             out.append((key, (p, "pinnacle_marcador")))
         for key, p in jp.items():
             out.append((key, (p, "pinnacle")))
